@@ -1,0 +1,7305 @@
+[
+ {
+  "source": "pubmed",
+  "id": "43140239",
+  "topic_id": "BCI-03",
+  "title": "Machine Learning-Assisted Cross-Generational Discrimination of Tetracyclines Using a Dual-Channel AuNPs-Cu2+ Sensing Platform",
+  "authors": [
+   "Chen X",
+   "Zhuo Y",
+   "Liu F",
+   "Shi K",
+   "Han F",
+   "Zheng F",
+   "Li S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140239/",
+  "published": "2026-12-05",
+  "venue": "Analytical chemistry",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139212",
+  "topic_id": "BCI-03",
+  "title": "From Attention Control to Stimulus Selection: Neural Mechanisms Revealed by Multivariate Decoding and Functional Connectivity Analyses",
+  "authors": [
+   "Yang Q",
+   "Meyyappan S",
+   "Mangun GR",
+   "Ding M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139212/",
+  "published": "2026-12-04",
+  "venue": "NeuroImage",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138657",
+  "topic_id": "BCI-03",
+  "title": "Decoding music-brain interaction during sleep via tensor component analysis",
+  "authors": [
+   "Li F",
+   "Liu K",
+   "Dresler M",
+   "Lin J",
+   "Chen D",
+   "Cong F"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138657/",
+  "published": "2026-12-04",
+  "venue": "Journal of neural engineering",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140055",
+  "topic_id": "BCI-03",
+  "title": "Edge-centric functional diversity alterations and associated transcriptomic profiles of pain and vertigo in the migraine spectrum",
+  "authors": [
+   "Zhu S",
+   "Dong L",
+   "Zhang R",
+   "Zhang J",
+   "Zhu T",
+   "Min J",
+   "Yan T",
+   "Yang Y",
+   "Liu Y",
+   "Zhu X",
+   "He X",
+   "Lei D",
+   "Tan G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140055/",
+  "published": "2026-09-14",
+  "venue": "The journal of headache and pain",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139994",
+  "topic_id": "AI-02",
+  "title": "OncoClaim: an Expert-Informed LLM-based Clinical Decision Support System for Chemotherapeutic Agent Coverage Decisions",
+  "authors": [
+   "Lee S",
+   "Kang M",
+   "Seo J",
+   "Song H",
+   "Park N",
+   "Jung K",
+   "Kim J",
+   "Hwang JH",
+   "Kim B",
+   "Lee JC"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139994/",
+  "published": "2026-12-05",
+  "venue": "Journal of medical systems",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138770",
+  "topic_id": "AI-03",
+  "title": "Image-based traffic regulation applicability inference via taxonomy-guided visual-semantic alignment and learnable prerequisite aggregation",
+  "authors": [
+   "Wu J",
+   "Yu R",
+   "Jian B",
+   "Zou Z"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138770/",
+  "published": "2026-12-04",
+  "venue": "Accident; analysis and prevention",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138667",
+  "topic_id": "AI-06",
+  "title": "uniGradICON: A generalizable and transferable foundation model for medical image registration",
+  "authors": [
+   "Tian L",
+   "Greer H",
+   "Demir B",
+   "Kwitt R",
+   "Vialard FX",
+   "San José Estépar R",
+   "Bouix S",
+   "Rushmore R",
+   "Rosen MS",
+   "Iglesias JE",
+   "Niethammer M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138667/",
+  "published": "2026-11-26",
+  "venue": "Medical image analysis",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139955",
+  "topic_id": "AI-07",
+  "title": "Clinical characteristics of diffuse-trickling macular atrophy in Japanese patients: overlap with extensive macular atrophy with pseudodrusen-like appearance (EMAP)",
+  "authors": [
+   "Kato Y",
+   "Kawashima H",
+   "Nagashima R",
+   "Kato K",
+   "Kondo M",
+   "Tsunoda K",
+   "Sekiryu T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139955/",
+  "published": "2026-12-05",
+  "venue": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139845",
+  "topic_id": "AI-07",
+  "title": "Multimodal retinal imaging identifies a persistent microvascular phenotype in repaired aortic coarctation: an oculomics study",
+  "authors": [
+   "Anjos R",
+   "Anjos R",
+   "Cordeiro S",
+   "Rato J",
+   "Rodrigues Alves N",
+   "Ferreira C",
+   "Quendera B",
+   "Gouveia P",
+   "Caldeira L",
+   "Serrasqueiro P",
+   "Melo T",
+   "Abegão Pinto L",
+   "Carneiro Â"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139845/",
+  "published": "2026-12-04",
+  "venue": "Eye (London, England)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139809",
+  "topic_id": "AI-07",
+  "title": "Multi-omics-derived heart failure endotypes predict clinical heart failure progression",
+  "authors": [
+   "Esenkova EE",
+   "Koeck T",
+   "Lerner R",
+   "Baker D",
+   "Rausch FS",
+   "Bauer KI",
+   "Nuber M",
+   "Valentini G",
+   "Bindila L",
+   "Wild PS",
+   "Casiraghi E",
+   "Araldi E"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139809/",
+  "published": "2026-12-04",
+  "venue": "Communications medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139199",
+  "topic_id": "AI-07",
+  "title": "Osteoarthritis Year In Review 2026: Rehabilitation and outcomes",
+  "authors": [
+   "Mao X",
+   "Wang Z",
+   "He S",
+   "He H",
+   "Su Y",
+   "Wei Q",
+   "He C",
+   "Haber T",
+   "Zhu S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139199/",
+  "published": "2026-12-04",
+  "venue": "Osteoarthritis and cartilage",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139144",
+  "topic_id": "AI-07",
+  "title": "Management of irritable bowel syndrome",
+  "authors": [
+   "van Gils T",
+   "Chang L",
+   "Simrén M",
+   "Shin AS"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139144/",
+  "published": "2026-12-04",
+  "venue": "Gastroenterology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139138",
+  "topic_id": "AI-07",
+  "title": "Multimodal deep neural network for predicting post-SBRT recurrence in early-stage NSCLC integrating heterogeneous features for personalized treatment",
+  "authors": [
+   "Halder K",
+   "Mix MD",
+   "Podder R",
+   "Biswas T",
+   "Bogart JA",
+   "Podder T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139138/",
+  "published": "2026-12-04",
+  "venue": "Radiotherapy and oncology : journal of the European Society for Therapeutic Radiology and Oncology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139029",
+  "topic_id": "AI-07",
+  "title": "Tongue coating metabolites as a tool for the diagnosis of gastric cancer: A large-scale, multicenter prospective study",
+  "authors": [
+   "Pan L",
+   "Zhao J",
+   "Du L",
+   "Xu Z",
+   "Fang L",
+   "Wang Y",
+   "Ma Y",
+   "Zuo L",
+   "Lei H",
+   "Chen X",
+   "He W",
+   "Sun J",
+   "Chen X",
+   "Zheng G",
+   "Zheng Z",
+   "Fang J",
+   "Qiu B",
+   "Wang X",
+   "Xiang L",
+   "Ye Z",
+   "Chen L",
+   "Hu C",
+   "Zhang S",
+   "Zhang B",
+   "Cheng H",
+   "Zheng Y",
+   "Cheng X",
+   "Yuan L"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139029/",
+  "published": "2026-12-04",
+  "venue": "Cell reports. Medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139828",
+  "topic_id": "BIO-01",
+  "title": "Programmable extension of β-barrel nanopores enhances analyte retention and resolution",
+  "authors": [
+   "He H",
+   "Tett JRN",
+   "Green FF",
+   "Yuan Y",
+   "Di L",
+   "Sou RC",
+   "Bayley H",
+   "Thorneywork AL",
+   "Qing Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139828/",
+  "published": "2026-12-04",
+  "venue": "Nature nanotechnology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139761",
+  "topic_id": "BIO-01",
+  "title": "Converting low-affinity modules into affinity-enhanced binders through rapamycin-induced FRB-FKBP oligomerization",
+  "authors": [
+   "Yamagishi M",
+   "Isobe M",
+   "Inobe T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139761/",
+  "published": "2026-12-04",
+  "venue": "Journal of bioscience and bioengineering",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139241",
+  "topic_id": "BIO-01",
+  "title": "The History of Steroids: Key Milestones and Current Insights",
+  "authors": [
+   "Kuzminac I"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139241/",
+  "published": "2026-12-04",
+  "venue": "The Journal of steroid biochemistry and molecular biology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138677",
+  "topic_id": "BIO-01",
+  "title": "An engineered signal-amplified biosensor platform for ultrasensitive detection of SOS-inducing genotoxicants",
+  "authors": [
+   "Li J",
+   "Su Y",
+   "Chen Z",
+   "Xiong Y",
+   "Zhai J",
+   "Bian Y",
+   "Wang E",
+   "Fang X"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138677/",
+  "published": "2026-12-02",
+  "venue": "Biosensors & bioelectronics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139892",
+  "topic_id": "BIO-02",
+  "title": "Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome",
+  "authors": [
+   "Barin E",
+   "Darge N",
+   "Nambiar DR",
+   "Becker T",
+   "Beckmann R",
+   "Ordureau A",
+   "An H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139892/",
+  "published": "2026-12-04",
+  "venue": "Nature chemical biology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139286",
+  "topic_id": "BIO-02",
+  "title": "Functional variant rs4151680 in 5q31.3 confers major depressive disorder risk by regulating CTCF/SMC3 binding and PCDHA8 expression",
+  "authors": [
+   "Hou Z",
+   "Mu C",
+   "Cheng Z",
+   "Chen R",
+   "Li S",
+   "Wang J",
+   "Li D",
+   "Guo W",
+   "Luo X",
+   "Liu X",
+   "Li Y",
+   "Yuan Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139286/",
+  "published": "2026-12-04",
+  "venue": "Neurobiology of disease",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139280",
+  "topic_id": "BIO-02",
+  "title": "High-light-induced PpMYB73-PpPrx52 module promotes lignin deposition to enhance pear leaf sunburn tolerance",
+  "authors": [
+   "Zhang L",
+   "Du W",
+   "Cheng Y",
+   "Dong X",
+   "Chen Q",
+   "Fan J",
+   "Zhang J",
+   "Liu W",
+   "Liu Z",
+   "Li X",
+   "Tu J",
+   "Zhu H",
+   "Hu H",
+   "Yang X"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139280/",
+  "published": "2026-12-04",
+  "venue": "Plant science : an international journal of experimental plant biology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140085",
+  "topic_id": "BIO-02",
+  "title": "CRISPR/Cas9-mediated generation of a green hypocotyl-marked male-sterile line for hybrid seed production in Solanum lycopersicum",
+  "authors": [
+   "Luo D",
+   "Jiang M",
+   "Du J",
+   "Liu J",
+   "Huang S",
+   "Deng R",
+   "Zhang S",
+   "Li Y",
+   "Fu S",
+   "Khan M",
+   "Fan Z",
+   "Wang S",
+   "Wang X"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140085/",
+  "published": "2026-09-16",
+  "venue": "BMC plant biology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139104",
+  "topic_id": "BIO-03",
+  "title": "Accelerating Pre-Clinical mRNA-LNP vaccine Studies: Optimising dosing and assessment timepoints for formulation screening",
+  "authors": [
+   "Macfarlane R",
+   "Hussain M",
+   "McMillan C",
+   "Orr N",
+   "Thomas A",
+   "Clarke S",
+   "Perrie Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139104/",
+  "published": "2026-12-04",
+  "venue": "European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139031",
+  "topic_id": "BIO-03",
+  "title": "Mosaic hemagglutinin mRNA vaccines advance toward a universal influenza B vaccine",
+  "authors": [
+   "Matsumura T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139031/",
+  "published": "2026-12-04",
+  "venue": "Molecular therapy : the journal of the American Society of Gene Therapy",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139702",
+  "topic_id": "BIO-05",
+  "title": "Customizing functional feed through low-carbon biomanufacturing to promote animal health and growth",
+  "authors": [
+   "Shi Z",
+   "Cui K",
+   "Wu D",
+   "Xu X",
+   "He H",
+   "Rong W",
+   "Yang Y",
+   "Yuan Q",
+   "Zhou H",
+   "Yao Y",
+   "Zhang Z",
+   "Yu H",
+   "Zhou X",
+   "Huang Y",
+   "Zhang Z",
+   "Li S",
+   "Wang H",
+   "Yin Y",
+   "Zeng J",
+   "Wang G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139702/",
+  "published": "2026-12-05",
+  "venue": "Trends in biotechnology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139836",
+  "topic_id": "BIO-05",
+  "title": "A gene therapy strategy for deoxyhypusine synthase (DHPS) deficiency",
+  "authors": [
+   "Santo CN",
+   "Shinkle MR",
+   "Blanch R",
+   "R Mantas Dias A",
+   "Long C",
+   "Konishi C",
+   "Yang Q",
+   "Devinsky O",
+   "Laze J",
+   "L Mastracci T",
+   "Muotri AR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139836/",
+  "published": "2026-12-04",
+  "venue": "Gene therapy",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139121",
+  "topic_id": "BIO-05",
+  "title": "Targeting Cellular Pseudo-Senescence to Overcome PARP inhibitors Resistance in BRCA1-Mutated Breast Cancer",
+  "authors": [
+   "Tian Z",
+   "Chatla S",
+   "Indulkar S",
+   "Liu Y",
+   "Morris A",
+   "Le BV",
+   "Kim D",
+   "Wei X",
+   "Liao Y",
+   "Yang D",
+   "Pompetti A",
+   "Calendo G",
+   "Wang C",
+   "Edmonston TB",
+   "Lou Z",
+   "Chen L",
+   "Skorski T",
+   "Wang L",
+   "Huang J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139121/",
+  "published": "2026-12-04",
+  "venue": "Cancer letters",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140228",
+  "topic_id": "BIO-05",
+  "title": "Unraveling Molecular Mechanism Underlying Chemo-Resistance of Gestational Choriocarcinoma: Current Evidence and Insufficiency",
+  "authors": [
+   "Wang X",
+   "Wang W",
+   "Xiang Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140228/",
+  "published": "2026-12-01",
+  "venue": "Cancer medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43136740",
+  "topic_id": "BIO-05",
+  "title": "Abstract Supplement: Basic Science and Pathogenesis",
+  "authors": [
+   "Peng J",
+   "Shi J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43136740/",
+  "published": "2026-12-01",
+  "venue": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43136717",
+  "topic_id": "BIO-05",
+  "title": "Abstract Supplement: Basic Science and Pathogenesis",
+  "authors": [
+   "Qin W",
+   "Nie S",
+   "Wei Y",
+   "Pang Y",
+   "Jia J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43136717/",
+  "published": "2026-12-01",
+  "venue": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139018",
+  "topic_id": "BIO-07",
+  "title": "Digital health technology applications in systemic lupus Erythematosus: A scoping review",
+  "authors": [
+   "Wang Y",
+   "Xue F",
+   "Zhao Y",
+   "Guo J",
+   "Qiao C",
+   "Miao H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139018/",
+  "published": "2026-12-04",
+  "venue": "Lupus",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138965",
+  "topic_id": "BIO-10",
+  "title": "Radiologic selective salpingography and fallopian tube recanalization for proximal tubal obstruction: A review of patient selection and treatment pathways before in vitro fertilization",
+  "authors": [
+   "Beard TE",
+   "Sajnani P",
+   "Goli C",
+   "Nelson E",
+   "Prakash N",
+   "Curtis N",
+   "Derrick DK",
+   "Angulo C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138965/",
+  "published": "2026-11-28",
+  "venue": "Clinical imaging",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140121",
+  "topic_id": "KMD-01",
+  "title": "Electroacupuncture for erectile dysfunction in patients after robotic-assisted radical prostatectomy: study protocol for a randomized controlled trial",
+  "authors": [
+   "Li J",
+   "Chen Y",
+   "Yang L",
+   "Wen Q",
+   "Lv J",
+   "Liu Z",
+   "Liu L",
+   "Li N",
+   "Lu L",
+   "Dong Q"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140121/",
+  "published": "2026-10-02",
+  "venue": "BMC complementary medicine and therapies",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139091",
+  "topic_id": "KMD-02",
+  "title": "Intradermal needle embedding combined with Wuzi herbal hot compress for gastrointestinal reactions induced by CHOP chemotherapy in diffuse large B-cell lymphoma: a randomized controlled clinical study",
+  "authors": [
+   "Xiao W",
+   "Lyu G",
+   "Wen X"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139091/",
+  "published": "2026-12-04",
+  "venue": "Fungal genetics and biology : FG & B",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139792",
+  "topic_id": "PHM-01",
+  "title": "The Heisenberg Fingerprint: Quantum-Informed Molecular Similarity from Neural Network Potential Hidden States",
+  "authors": [
+   "Noorbehesht RR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139792/",
+  "published": "2026-12-05",
+  "venue": "Journal of chemical information and modeling",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140072",
+  "topic_id": "PHM-01",
+  "title": "Enhancing QSAR-based prediction of acetylcholinesterase inhibitors via RA-SMOGN data augmentation and explainable machine learning",
+  "authors": [
+   "Ghanem I",
+   "Ayyad SM",
+   "Fouad KM",
+   "Saafan MM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140072/",
+  "published": "2026-12-04",
+  "venue": "BMC bioinformatics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139920",
+  "topic_id": "PHM-01",
+  "title": "Multiplexed pan-soluble ligandome assaying via OASIS",
+  "authors": [
+   "Lee YH",
+   "Doctor Y",
+   "Kumar S",
+   "Zhang Y",
+   "Rainaldi J",
+   "Pan E",
+   "Sanghvi M",
+   "Nourreddine S",
+   "Mali P"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139920/",
+  "published": "2026-12-04",
+  "venue": "Nature methods",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139891",
+  "topic_id": "PHM-01",
+  "title": "Discovery of a VHL molecular glue degrader of GEMIN3 by picowell RNA-seq",
+  "authors": [
+   "Bushman JW",
+   "Deng W",
+   "Samarasinghe KTG",
+   "Liu HY",
+   "Li S",
+   "Vaish A",
+   "Golkar A",
+   "Ou SC",
+   "Ahn J",
+   "Harijan RK",
+   "Han H",
+   "Duffy T",
+   "Imler E",
+   "Wu J",
+   "Rawson R",
+   "Liu L",
+   "Ndungu JM",
+   "Hocker MD",
+   "Roy A",
+   "Senese AD",
+   "Lin CC",
+   "Tran D",
+   "Campos A",
+   "Blanco G",
+   "Toth JI",
+   "Velentza A",
+   "Burritt A",
+   "Parker GS",
+   "Thompson PA",
+   "Bailey S",
+   "den Besten W",
+   "Voss S",
+   "Zhou B",
+   "Ashton KS",
+   "Bedel O",
+   "Min J",
+   "Potts PR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139891/",
+  "published": "2026-12-04",
+  "venue": "Nature chemical biology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139283",
+  "topic_id": "PHM-01",
+  "title": "The α9α10 nicotinic acetylcholine receptor: Structure, signaling, and therapeutic potential",
+  "authors": [
+   "Yang S",
+   "Wang C",
+   "Adams DJ",
+   "Yu R"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139283/",
+  "published": "2026-12-04",
+  "venue": "Pharmacology & therapeutics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139215",
+  "topic_id": "PHM-01",
+  "title": "AI-Driven identification of novel anti-infectives against Acanthamoeba Keratitis",
+  "authors": [
+   "Siddiqui R",
+   "Khan NA"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139215/",
+  "published": "2026-12-04",
+  "venue": "Experimental parasitology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139076",
+  "topic_id": "PHM-01",
+  "title": "Design and optimization of ESK242-based non-amino acid LAT1 inhibitors",
+  "authors": [
+   "Landers N",
+   "Khadka G",
+   "Schober JM",
+   "Patel BA"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139076/",
+  "published": "2026-12-04",
+  "venue": "Bioorganic & medicinal chemistry letters",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140243",
+  "topic_id": "PHM-02",
+  "title": "High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A",
+  "authors": [
+   "Marquez-Gomez PL",
+   "Patel A",
+   "Damiano SR",
+   "Zheng C",
+   "Peralta-Yahya P"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140243/",
+  "published": "2026-12-05",
+  "venue": "ACS synthetic biology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139795",
+  "topic_id": "PHM-02",
+  "title": "Designing Precision Nanomedicine: Integrating Thermodynamics with Kinetics",
+  "authors": [
+   "Xie Z",
+   "Deng Y",
+   "Yang Y",
+   "Ruiz-Pérez L",
+   "Tian X",
+   "Battaglia G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139795/",
+  "published": "2026-12-05",
+  "venue": "ACS nano",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140271",
+  "topic_id": "PHM-02",
+  "title": "Quantitative analysis of placebo response and their influencing factors in clinical trials of generalized anxiety disorder",
+  "authors": [
+   "Sun J",
+   "Wang S",
+   "Yang J",
+   "Li X",
+   "Han Z",
+   "Lv Y",
+   "Zheng Q",
+   "Li L"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140271/",
+  "published": "2026-12-04",
+  "venue": "Journal of psychopharmacology (Oxford, England)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139662",
+  "topic_id": "PHM-02",
+  "title": "Overcoming skin barrier with advanced microneedle applicators: a review of mechanistic design and delivery performance",
+  "authors": [
+   "Yang Z",
+   "Jiang Z",
+   "Gong M",
+   "Chen T",
+   "Lu Z",
+   "Liang Y",
+   "Li Y",
+   "Lu C",
+   "Quan G",
+   "Wu C",
+   "Hu W",
+   "Peng T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139662/",
+  "published": "2026-12-04",
+  "venue": "Expert opinion on drug delivery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139333",
+  "topic_id": "PHM-02",
+  "title": "Pharmacokinetic tuning of prodrug-enabled cocktails in polymeric micelles to maximize cancer photo-chemo-immunotherapy efficacy",
+  "authors": [
+   "Cui L",
+   "Jiang Y",
+   "Wang H",
+   "Zhu H",
+   "Wang K",
+   "Chen X",
+   "Wang H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139333/",
+  "published": "2026-12-04",
+  "venue": "Acta biomaterialia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139329",
+  "topic_id": "PHM-02",
+  "title": "Path dependence in cancer therapy: how treatment history shapes drug resistance and future response",
+  "authors": [
+   "Liu G",
+   "Fu Z"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139329/",
+  "published": "2026-12-04",
+  "venue": "Critical reviews in oncology/hematology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139292",
+  "topic_id": "PHM-02",
+  "title": "Pharmaceutical nanocrystals for biopharmaceutics classification system (BCS) class II and IV drugs: A critical review of formulation strategies, clinical translation, and regulatory challenges",
+  "authors": [
+   "Patel K",
+   "Lalan M",
+   "Patel J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139292/",
+  "published": "2026-12-04",
+  "venue": "International journal of pharmaceutics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139253",
+  "topic_id": "PHM-02",
+  "title": "A Novel Benzothiophene Compound Attenuates Cisplatin-Induced Acute Kidney Injury by Activating the Nrf2 Pathway",
+  "authors": [
+   "Duan Y",
+   "Huang J",
+   "Zhao J",
+   "Tan S",
+   "Pan W",
+   "Yan J",
+   "Wang Y",
+   "Fu Y",
+   "Luo Z",
+   "Tong Q",
+   "Zhang Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139253/",
+  "published": "2026-12-04",
+  "venue": "European journal of pharmacology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139106",
+  "topic_id": "PHM-02",
+  "title": "Development of a galantamine transdermal patch with prolonged hippocampal exposure in rats: Systemic pharmacokinetics and formulation-skin transport",
+  "authors": [
+   "Xing L",
+   "Xu R",
+   "Wang J",
+   "Gong K",
+   "Liu C",
+   "Wang L",
+   "Lu Z",
+   "Fang L"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139106/",
+  "published": "2026-12-04",
+  "venue": "European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139105",
+  "topic_id": "PHM-02",
+  "title": "Establishing in vitro-in vivo relationship for inhalable microspheres: predicting therapeutic outcomes in pulmonary arterial hypertension via seeking critical in vitro drug release rate",
+  "authors": [
+   "Qin L",
+   "Wang S",
+   "Song R",
+   "Su J",
+   "Cui Z",
+   "Wang H",
+   "Li J",
+   "Mondalek F",
+   "Chen L",
+   "Zhang Y",
+   "Mao S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139105/",
+  "published": "2026-12-04",
+  "venue": "European journal of pharmaceutics and biopharmaceutics : official journal of Arbeitsgemeinschaft fur Pharmazeutische Verfahrenstechnik e.V",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139075",
+  "topic_id": "PHM-02",
+  "title": "Design, synthesis, and antitrypanosomal activity of a novel hit benzofuro-pyrrolopyrimidinone (BFP-400) and its Analogs for human African trypanosomiasis",
+  "authors": [
+   "Karra SBNH",
+   "McKeon JEM",
+   "Roster CP",
+   "Kaur V",
+   "Morris JC",
+   "Khaliq T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139075/",
+  "published": "2026-12-04",
+  "venue": "Bioorganic & medicinal chemistry letters",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139073",
+  "topic_id": "PHM-02",
+  "title": "Association between pharmacist attitudes and opioid-related service provision in rural pharmacies in the Southeastern United States",
+  "authors": [
+   "Armistead LT",
+   "Yen KD",
+   "Chapman NG",
+   "Lee SA",
+   "Carpenter DM",
+   "Mihas P",
+   "Hughes TD",
+   "Ferreri SP"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139073/",
+  "published": "2026-12-04",
+  "venue": "Journal of the American Pharmacists Association : JAPhA",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138923",
+  "topic_id": "PHM-02",
+  "title": "Reciprocal kinase gene fusions in non-small cell lung cancer: Insights from large-scale circulating tumor DNA profiling",
+  "authors": [
+   "Roisman LC",
+   "Kian W",
+   "Anoze A",
+   "Levitas D",
+   "Gillis R",
+   "Kahala D",
+   "Grinberg RD",
+   "Jain S",
+   "Soussan-Gutman L",
+   "Olsen S",
+   "Asna N",
+   "Peled N"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138923/",
+  "published": "2026-12-04",
+  "venue": "Translational oncology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139327",
+  "topic_id": "PHM-03",
+  "title": "Chronic oral cannabidiol and escitalopram alone and in combination alter escape behavior in the rat elevated T-maze",
+  "authors": [
+   "de Alcaraz Conti DG",
+   "Petri G",
+   "de Zotti Nassis C",
+   "Alves FG"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139327/",
+  "published": "2026-12-04",
+  "venue": "Pharmacology, biochemistry, and behavior",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139162",
+  "topic_id": "PHM-03",
+  "title": "Potential drug-drug interaction between tacrolimus and clofazimine: A case report of Mycobacterium abscessus pulmonary disease after lung transplantation with concomitant itraconazole therapy",
+  "authors": [
+   "Hemmi M",
+   "Umemura K",
+   "Katada Y",
+   "Katsube Y",
+   "Hira D",
+   "Tsuda M",
+   "Nakagawa S",
+   "Yutaka Y",
+   "Nakajima D",
+   "Nagao M",
+   "Terada T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139162/",
+  "published": "2026-12-04",
+  "venue": "Journal of infection and chemotherapy : official journal of the Japan Society of Chemotherapy",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138773",
+  "topic_id": "PHM-03",
+  "title": "Triglyceride-rich lipoproteins, low-density lipoproteins, and risk of abdominal aortic aneurysm: a Mendelian randomisation study",
+  "authors": [
+   "Yuan S",
+   "Björnson E",
+   "Shakt G",
+   "Dinatale T",
+   "Lynch JA",
+   "Temel RE",
+   "Lu HS",
+   "Daugherty A",
+   "Chang KM",
+   "Tsao PS",
+   "Adkar SS",
+   "Levin MG",
+   "Damrauer SM",
+   "Leeper NJ",
+   "VA Million Veteran Program"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138773/",
+  "published": "2026-12-04",
+  "venue": "EBioMedicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140342",
+  "topic_id": "PHM-04",
+  "title": "Implementation Practices Among Pharmacogenomics Global Research Network (PGRN) Sites: Global Landscape Survey by the PGRN Implementation Working Group",
+  "authors": [
+   "Elchynski AL",
+   "Nguyen JQ",
+   "Al Alshaykh H",
+   "Bargal SA",
+   "Brand R",
+   "Cook KJ",
+   "Keuler N",
+   "Lee JC",
+   "Lemke L",
+   "Ochi T",
+   "Petry NJ",
+   "Ramsey LB",
+   "Tsermpini EE",
+   "Aquilante CL",
+   "Bishop JR",
+   "Campbell R",
+   "Cavallari LH",
+   "Cicali EJ",
+   "Duong BQ",
+   "Hoffecker G",
+   "Monte A",
+   "Morris S",
+   "Nagy M",
+   "El Rouby N",
+   "Stevenson JM",
+   "Tuteja S",
+   "Ziyada A",
+   "Smith DM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140342/",
+  "published": "2026-12-05",
+  "venue": "Clinical pharmacology and therapeutics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140353",
+  "topic_id": "PHM-05",
+  "title": "Formulation development and characterization of nanolipogel-based topical drug delivery of Aegle marmelos leaf extract for wound healing",
+  "authors": [
+   "Sharma DK",
+   "Pradhan S",
+   "Mishra A",
+   "Pradhan AK"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140353/",
+  "published": "2026-12-05",
+  "venue": "Journal of biomaterials science. Polymer edition",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140329",
+  "topic_id": "PHM-05",
+  "title": "Curcumin-loaded nanoparticles reduce α-synuclein aggregation and mitochondrial dysfunction in an in vitro model of Parkinson's disease",
+  "authors": [
+   "Burns J",
+   "Fisher D",
+   "Bardien S",
+   "Dube A",
+   "Smith L"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140329/",
+  "published": "2026-12-05",
+  "venue": "FEBS open bio",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140029",
+  "topic_id": "PHM-05",
+  "title": "Mechanistic and translational insights into exosomal microRNAs in autoimmune disease modulation",
+  "authors": [
+   "Sahu A",
+   "Dwivedi SD",
+   "Yadav S",
+   "Singh MR",
+   "Singh D"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140029/",
+  "published": "2026-12-05",
+  "venue": "Immunologic research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140176",
+  "topic_id": "PHM-05",
+  "title": "Shared surface antigens across immune-cold cancers: a framework for target selection in antigen-directed therapies",
+  "authors": [
+   "Alvarez VM",
+   "Tran NL",
+   "Pham VT",
+   "Zheng L",
+   "Huang G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140176/",
+  "published": "2026-12-04",
+  "venue": "Experimental hematology & oncology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140030",
+  "topic_id": "PHM-05",
+  "title": "Evaluation of Intranasal Drug Delivery Systems for Antidepressants: In Vitro, Ex Vivo, In Vivo, In Silico and Beyond",
+  "authors": [
+   "Makwana SV",
+   "Dave DJ",
+   "Lalwani AN"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140030/",
+  "published": "2026-12-04",
+  "venue": "AAPS PharmSciTech",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140026",
+  "topic_id": "PHM-05",
+  "title": "Advancing Dapsone Delivery for Leprosy: Stable PLGA Nanoparticles with Efficient Schwann Cell Internalization",
+  "authors": [
+   "Martins JCD",
+   "do Amaral MKO",
+   "Cavalcante IH",
+   "da Silva JSF",
+   "Borbely AU",
+   "Oliveira ACJ",
+   "da Silva-Júnior EF",
+   "de La Roca Soares MF",
+   "Soares-Sobrinho JL",
+   "Chaves LL"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140026/",
+  "published": "2026-12-04",
+  "venue": "AAPS PharmSciTech",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140023",
+  "topic_id": "PHM-05",
+  "title": "Development and Characterization of Cellulose Acetate Propionate-Based In Situ Forming Gels Co-loaded with Levofloxacin and Mupirocin for Localized Periodontal Therapy",
+  "authors": [
+   "Thammasut W",
+   "Pitchayakorn P",
+   "Puyathorn N",
+   "Phaechamud T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140023/",
+  "published": "2026-12-04",
+  "venue": "AAPS PharmSciTech",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139915",
+  "topic_id": "PHM-05",
+  "title": "Emerging bladder-sparing treatment approaches for muscle-invasive bladder cancer",
+  "authors": [
+   "Necchi A",
+   "Crupi E",
+   "Ghatalia P",
+   "Geynisman DM",
+   "Galsky MD"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139915/",
+  "published": "2026-12-04",
+  "venue": "Nature reviews. Clinical oncology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139760",
+  "topic_id": "PHM-05",
+  "title": "Corrigendum to \"MnOx nanoflower-based ultrasound-responsive drug delivery for sonodynamic therapy of wound infections\" [Ultrason. Sonochem. 121 (2025) 107530]",
+  "authors": [
+   "Xu J",
+   "Liu Y",
+   "Zhang G",
+   "Wu J",
+   "Cui X",
+   "Wei W",
+   "Yuan Z",
+   "Bu L",
+   "Han H",
+   "Li W",
+   "Song Z"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139760/",
+  "published": "2026-12-04",
+  "venue": "Ultrasonics sonochemistry",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139703",
+  "topic_id": "PHM-05",
+  "title": "Single-cell spatial pharmacobiology for precision oncology",
+  "authors": [
+   "Cui X",
+   "Shay C",
+   "Saba NF",
+   "Teng Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139703/",
+  "published": "2026-12-04",
+  "venue": "Trends in pharmacological sciences",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139339",
+  "topic_id": "PHM-05",
+  "title": "Preventing cisplatin inactivation by thiol metabolites in Fusobacterium nucleatum-infected tumours using stimuli-responsive micelles co-loaded with benzoyl metronidazole and cisplatin",
+  "authors": [
+   "Cao Y",
+   "van der Mei HC",
+   "Ren Y",
+   "Shi L",
+   "Busscher HJ"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139339/",
+  "published": "2026-12-04",
+  "venue": "Acta biomaterialia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139308",
+  "topic_id": "PHM-05",
+  "title": "Natural deep eutectic solvents for nanocellulose production from agro-food lignocellulosic biomass: Green valorization, functionalization, and applications-A review",
+  "authors": [
+   "Aaliya B",
+   "Akhila PP",
+   "Maqsood S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139308/",
+  "published": "2026-12-04",
+  "venue": "International journal of biological macromolecules",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139300",
+  "topic_id": "PHM-05",
+  "title": "Pyroptosis in Skeletal Muscle Disorders: Molecular Mechanisms and Therapeutic Prospects - From Inflammatory Imbalance to Precision Regulation",
+  "authors": [
+   "Yao X",
+   "Chen C",
+   "He M",
+   "Ji Y",
+   "Chen B",
+   "Sun H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139300/",
+  "published": "2026-12-04",
+  "venue": "Pharmacological research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139347",
+  "topic_id": "PHM-06",
+  "title": "Drug-associated pulmonary arterial hypertension: implementing innovative methods for signal detection and evaluation",
+  "authors": [
+   "Khouri C",
+   "Chaumais MC"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139347/",
+  "published": "2026-12-04",
+  "venue": "Presse medicale (Paris, France : 1983)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139089",
+  "topic_id": "PHM-06",
+  "title": "The ocular GIP/GIPR axis: a scoping review of experimental evidence and ocular outcomes associated with dual incretin agonism",
+  "authors": [
+   "Wang Z",
+   "Liu Y",
+   "Zich LW"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139089/",
+  "published": "2026-12-04",
+  "venue": "Experimental eye research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138935",
+  "topic_id": "PHM-06",
+  "title": "Anaphylaxis following TAK-003 (QDENGA®) dengue vaccination in Brazil's national immunization program: safety signal update and quantitative benefit-risk assessment",
+  "authors": [
+   "Percio J",
+   "Silva RMA",
+   "López AM",
+   "Kobayashi CD",
+   "Wachira VK",
+   "da Nóbrega MEB",
+   "Andrade PHS",
+   "Dos Santos RC",
+   "de Moraes MB",
+   "Cabral CM",
+   "Marinho AKBB",
+   "Fernandes EG"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138935/",
+  "published": "2026-12-04",
+  "venue": "Vaccine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139370",
+  "topic_id": "PHM-06",
+  "title": "Strengthening Pharmacovigilance Signal Detection With Electronic Healthcare Data",
+  "authors": [
+   "E JY",
+   "Maro JC",
+   "Muñoz MA",
+   "Cohet C",
+   "Sen R",
+   "Ryan P",
+   "Bray BD",
+   "Tcherny-Lessenot S",
+   "Alexander GC",
+   "Juhaeri J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139370/",
+  "published": "2026-12-01",
+  "venue": "Pharmacoepidemiology and drug safety",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139344",
+  "topic_id": "PHM-07",
+  "title": "Antimicrobial-Resistant Bacteria in the External Auditory Canal of Healthy Dogs: A Culture-Based Survey with One Health Implications",
+  "authors": [
+   "Dumont-Viollaz A",
+   "Mardones FO",
+   "García P",
+   "Guzmán-Marín B",
+   "Del Rio LC",
+   "Nuñez A",
+   "Thomson P"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139344/",
+  "published": "2026-12-04",
+  "venue": "Veterinary journal (London, England : 1997)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139182",
+  "topic_id": "PHM-07",
+  "title": "Phenotypic Characterization of Staphylococcus coagulans and Staphylococcus schleiferi Isolated from Dogs with Otitis Externa",
+  "authors": [
+   "Dias ME",
+   "de Mendonça JB",
+   "da Silva KM",
+   "Cabelleira MS",
+   "Borges KA",
+   "Furian TQ",
+   "Barth PO",
+   "Barth AL",
+   "do Nascimento VP"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139182/",
+  "published": "2026-12-04",
+  "venue": "Microbial pathogenesis",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139095",
+  "topic_id": "PHM-07",
+  "title": "Isolation, Genomic Characterization, and Cross-Serovar Lytic Activity of a Novel Kayfunavirus Phage against Salmonella Typhi, Paratyphi A, and Typhimurium",
+  "authors": [
+   "Zaman P",
+   "Ashfaq A",
+   "Khan M",
+   "Osama M",
+   "Adnan F",
+   "Andleeb S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139095/",
+  "published": "2026-12-04",
+  "venue": "Journal of global antimicrobial resistance",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138845",
+  "topic_id": "PHM-07",
+  "title": "Overlooked dissemination and risk characteristics of antibiotic resistance genes in bullfrog aquaculture sediments",
+  "authors": [
+   "Zhang L",
+   "Yang Y",
+   "Fan S",
+   "Li Y",
+   "Xie S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138845/",
+  "published": "2026-12-04",
+  "venue": "Journal of environmental management",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138669",
+  "topic_id": "PHM-07",
+  "title": "Genomic surveillance of Helicobacter pylori in Germany, 2021-2025: Stable resistance levels and declining prevalence of cag pathogenicity island",
+  "authors": [
+   "Ailloud F",
+   "Spiessberger B",
+   "Schulz C",
+   "Suerbaum S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138669/",
+  "published": "2026-12-04",
+  "venue": "International journal of medical microbiology : IJMM",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138969",
+  "topic_id": "PHM-07",
+  "title": "Selenocyanates as dual-action adjuvants to revitalize carbapenem and colistin against MBL- and MCR-producing Enterobacteriaceae",
+  "authors": [
+   "Wu L",
+   "Zhang X",
+   "Dan S",
+   "Zhang Y",
+   "Xu H",
+   "Wang D",
+   "Zhang H",
+   "Chen C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138969/",
+  "published": "2026-12-01",
+  "venue": "European journal of medicinal chemistry",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138915",
+  "topic_id": "PHM-07",
+  "title": "Efficacy of a lytic bacteriophage and competitive exclusion clones on the reduction of fluoroquinolone resistant Escherichia coli lineage ST744",
+  "authors": [
+   "Rahman MA",
+   "Abraham R",
+   "Lugsomya K",
+   "Mukerji S",
+   "Mansfield J",
+   "Hampson DJ",
+   "Uddin JM",
+   "Abraham S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138915/",
+  "published": "2026-12-01",
+  "venue": "Veterinary microbiology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43137933",
+  "topic_id": "PHM-07",
+  "title": "Challenges Posed by Microplastic-Antibiotic Complexes to Drinking-Water Safety: From Interaction Mechanisms to Process Interference",
+  "authors": [
+   "Li J",
+   "He G",
+   "Wang L",
+   "Wang L",
+   "Du Z",
+   "Liu B",
+   "Zhang J",
+   "Liu B",
+   "Wang Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43137933/",
+  "published": "2026-12-01",
+  "venue": "Water environment research : a research publication of the Water Environment Federation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140364",
+  "topic_id": "PHM-08",
+  "title": "A Pharmacist's Perspective on Acetaminophen Use in Pregnancy and Risk of Neurodevelopmental Disorders: A Joint Opinion of the Pediatrics and Women's Health Practice and Research Networks of the American College of Clinical Pharmacy",
+  "authors": [
+   "Hovey SW",
+   "Brandon H",
+   "Hall BA",
+   "Hebert MF",
+   "Matherne E",
+   "Mosteller J",
+   "Parrish RH 2nd",
+   "Raschka M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140364/",
+  "published": "2026-12-01",
+  "venue": "Journal of the American College of Clinical Pharmacy : JACCP",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139941",
+  "topic_id": "PHM-09",
+  "title": "Desmoplasia and high-grade morphology reflect distinct patterns of aggressive tumor biology in medullary thyroid carcinoma",
+  "authors": [
+   "Theurer S",
+   "Dralle H",
+   "Pretzell I",
+   "Bednaric E",
+   "Brandenburg T",
+   "Machlah YM",
+   "Führer-Sakel D",
+   "Weber F",
+   "Kersting D",
+   "Ingenwerth M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139941/",
+  "published": "2026-12-05",
+  "venue": "Virchows Archiv : an international journal of pathology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140292",
+  "topic_id": "PHM-09",
+  "title": "ALK and Pan-TRK Immunohistochemistry in Peripheral Neuroblastic Tumors: A Comparison of Clinicopathologic Associations",
+  "authors": [
+   "Konuk Demiröz B",
+   "Güvendir Bakkaloğlu İ",
+   "Şahin O",
+   "Taşkale AE",
+   "Yaylı E",
+   "Savaş MM",
+   "Tosun İ",
+   "Zemheri IE",
+   "Başsüllü N",
+   "Şirin Koç B",
+   "Kurtuluş G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140292/",
+  "published": "2026-12-04",
+  "venue": "Pediatric and developmental pathology : the official journal of the Society for Pediatric Pathology and the Paediatric Pathology Society",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139951",
+  "topic_id": "PHM-09",
+  "title": "The hidden target: high lipoprotein (a) beyond PCSK9i therapy",
+  "authors": [
+   "Sbrana F",
+   "Dal Pino B"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139951/",
+  "published": "2026-12-04",
+  "venue": "Internal and emergency medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139791",
+  "topic_id": "PHM-09",
+  "title": "Low-Density Lipoprotein-Hitchhiking Polypeptide Nanoparticles for Genetic Reprogramming of Lesional Macrophages in Advanced Atherosclerosis",
+  "authors": [
+   "Fang Q",
+   "Ren J",
+   "He J",
+   "Ma A",
+   "Pan H",
+   "Liu L",
+   "Cai L",
+   "Liang R"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139791/",
+  "published": "2026-12-04",
+  "venue": "Advanced materials (Deerfield Beach, Fla.)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139720",
+  "topic_id": "PHM-09",
+  "title": "Comparative Outcomes of Anti-Thymocyte Globulin Versus Basiliximab Induction Therapy in Deceased Donor Kidney Transplantation: A Single-Center Experience",
+  "authors": [
+   "Kwon J",
+   "Yoon SS",
+   "Park SC",
+   "Ohe H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139720/",
+  "published": "2026-12-04",
+  "venue": "Transplantation proceedings",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139700",
+  "topic_id": "PHM-09",
+  "title": "Engineering a cholesterol-remodeling and EGFR-degrading fusion protein to counteract adaptive resistance to EGFR-targeted cancer therapy",
+  "authors": [
+   "He B",
+   "Qian P",
+   "Zou P",
+   "Han Y",
+   "Li Y",
+   "Zhang Y",
+   "Shen Z",
+   "Xu C",
+   "Wei J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139700/",
+  "published": "2026-12-04",
+  "venue": "Trends in biotechnology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139687",
+  "topic_id": "PHM-09",
+  "title": "From mechanism to therapy: Targeting transcriptional and metabolic adaptation in advanced prostate cancer",
+  "authors": [
+   "Deng S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139687/",
+  "published": "2026-12-04",
+  "venue": "Urologic oncology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139517",
+  "topic_id": "PHM-09",
+  "title": "[Nasopharyngeal skull base infection involving the craniovertebral junction: a retrospective single-center case series]",
+  "authors": [
+   "Yan XD",
+   "Yu LG",
+   "Zhang SN",
+   "Wang L",
+   "Zhang XY",
+   "Jiang Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139517/",
+  "published": "2026-12-04",
+  "venue": "Zhonghua er bi yan hou tou jing wai ke za zhi = Chinese journal of otorhinolaryngology head and neck surgery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139338",
+  "topic_id": "PHM-09",
+  "title": "Sugar-conjugated Poly(Beta-Amino Ester) nanoparticles for mRNA delivery to Macrophages",
+  "authors": [
+   "Warren TR",
+   "Feng JT",
+   "Berlinicke CA",
+   "Antov D",
+   "Lim Y",
+   "Shoemaker G",
+   "Luly KM",
+   "Tzeng SY",
+   "Zack DJ",
+   "Green JJ"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139338/",
+  "published": "2026-12-04",
+  "venue": "Acta biomaterialia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139321",
+  "topic_id": "PHM-09",
+  "title": "A multifunctional photothermal nanoplatform enables tumor ablation and sustained antitumor immune protection",
+  "authors": [
+   "Furrer CL",
+   "Valerio TI",
+   "Patrock SX",
+   "Baharestani BA",
+   "Abousleiman G",
+   "Hoover AR",
+   "Williams AP",
+   "Wang L",
+   "Yeyeodu S",
+   "Takebe N",
+   "Yang J",
+   "Li M",
+   "Liu K",
+   "Chen WR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139321/",
+  "published": "2026-12-04",
+  "venue": "Journal of advanced research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139281",
+  "topic_id": "PHM-09",
+  "title": "The potential of anticancer peptides to become important melanoma therapeutics in the next decade",
+  "authors": [
+   "Venâncio CA",
+   "Leal APF",
+   "Buccini DF",
+   "Franco OL"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139281/",
+  "published": "2026-12-04",
+  "venue": "Pharmacology & therapeutics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139047",
+  "topic_id": "PHM-09",
+  "title": "Behavioural activation versus optimised usual care for depression in people with type 2 diabetes: an open-label, multicentre, parallel group, randomised controlled trial",
+  "authors": [
+   "Arsh A",
+   "Ahmed N",
+   "Afsheen N",
+   "Amin Z",
+   "Anas A",
+   "Khan SA",
+   "Aslam F",
+   "Afaq S",
+   "Ayub A",
+   "Ayesha R",
+   "Azad K",
+   "Basit A",
+   "Barker A",
+   "Bibi T",
+   "Coales K",
+   "Ekers D",
+   "Gibbs NK",
+   "Gilbody S",
+   "Halmkan S",
+   "Hayat N",
+   "Holt RIG",
+   "Huque R",
+   "Ishaq K",
+   "Jacobs R",
+   "Jannat R",
+   "Jennings HM",
+   "Keding A",
+   "Kellar I",
+   "Khan A",
+   "Kuddus A",
+   "Jahan KM",
+   "Nazerai A",
+   "Nisar Z",
+   "Nizami AT",
+   "Monisha SN",
+   "Naz A",
+   "Sarfraz M",
+   "Shaha SK",
+   "Shakoor H",
+   "Shahzadi S",
+   "Siddiqui F",
+   "Speen Z",
+   "Walker S",
+   "Yakimova A",
+   "Zavala GA",
+   "Fottrell E",
+   "Hewitt C",
+   "Haq ZU",
+   "Siddiqi N"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139047/",
+  "published": "2026-12-04",
+  "venue": "The Lancet. Global health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139028",
+  "topic_id": "PHM-09",
+  "title": "Multi-lineage evolution of drug resistance via a keratin 17+ aberrant basaloid drug-tolerant persister population in EGFR-mutant NSCLC",
+  "authors": [
+   "Morris BB",
+   "Nilsson MB",
+   "Earlie EM",
+   "Gardner EE",
+   "Liu X",
+   "Molkentine D",
+   "Yu X",
+   "Treviño S 3rd",
+   "Chen H",
+   "Halliday A",
+   "Xi Y",
+   "Wang J",
+   "Gibbons DL",
+   "Zhang J",
+   "Laughney AM",
+   "Elamin Y",
+   "Vokes NI",
+   "Le X",
+   "Heymach JV"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139028/",
+  "published": "2026-12-04",
+  "venue": "Cancer cell",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139026",
+  "topic_id": "PHM-09",
+  "title": "MAPKing lineage plasticity in EGFR-targeted therapy of lung cancer",
+  "authors": [
+   "Tong X",
+   "Ji H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139026/",
+  "published": "2026-12-04",
+  "venue": "Cancer cell",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138918",
+  "topic_id": "PHM-09",
+  "title": "N6-methyladenosine RNA modification in neurodegenerative diseases: From molecular mechanisms to therapeutic opportunities",
+  "authors": [
+   "Wang Z",
+   "Li K"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138918/",
+  "published": "2026-12-04",
+  "venue": "Experimental and molecular pathology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139977",
+  "topic_id": "PHM-10",
+  "title": "Combining Exercise and Obesity Pharmacotherapy: Implications for Body Composition and Functional Outcomes",
+  "authors": [
+   "Verboven K",
+   "Jensen E",
+   "Madsen LB",
+   "Torekov SS",
+   "Machado FVC"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139977/",
+  "published": "2026-12-05",
+  "venue": "Current obesity reports",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139872",
+  "topic_id": "PHM-10",
+  "title": "Genetic encoding of backbone-constrained amino acids expands the protein Ramachandran landscape",
+  "authors": [
+   "Ding W",
+   "Wei L",
+   "Chen Y",
+   "Lao L",
+   "Ma S",
+   "Miao D",
+   "Hu L",
+   "Yan Z",
+   "Liu C",
+   "Lin S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139872/",
+  "published": "2026-12-04",
+  "venue": "Nature chemistry",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139230",
+  "topic_id": "PHM-10",
+  "title": "Replacing carbohydrate with added protein at breakfast increases fat oxidation at rest and during exercise whilst reducing appetite and energy intake",
+  "authors": [
+   "Pinkney MG",
+   "Hulett CL",
+   "Procter EL",
+   "Mode WJA",
+   "Varley I",
+   "Hennis PJ",
+   "Clayton DJ",
+   "Slater T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139230/",
+  "published": "2026-12-04",
+  "venue": "Appetite",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43137459",
+  "topic_id": "PHM-10",
+  "title": "Abstract Supplement: Basic Science and Pathogenesis",
+  "authors": [
+   "Mohammad A",
+   "Richard J",
+   "Galea L"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43137459/",
+  "published": "2026-12-01",
+  "venue": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43137366",
+  "topic_id": "PHM-10",
+  "title": "Abstract Supplement: Basic Science and Pathogenesis",
+  "authors": [
+   "Choi MS"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43137366/",
+  "published": "2026-12-01",
+  "venue": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138638",
+  "topic_id": "PHM-11",
+  "title": "An Innovative Therapy for the Treatment of Severe Frostbite Using the Prostacyclin Mimetic Iloprost",
+  "authors": [
+   "Zottola AM",
+   "Frishman WH"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138638/",
+  "published": "2027-01-01",
+  "venue": "Cardiology in review",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140233",
+  "topic_id": "MED-01",
+  "title": "SGLT2 Inhibitors After Catheter Ablation for Atrial Fibrillation: A Reconstructed Kaplan-Meier Individual Patient Data and Trial Sequential Meta-Analysis of Randomized Controlled Trials",
+  "authors": [
+   "Awashra A",
+   "Balbaa E",
+   "Emara A",
+   "Hamed BM",
+   "Taha HI",
+   "Marouf O",
+   "Elgendy MS",
+   "Shubietah A",
+   "Al-Sadawi M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140233/",
+  "published": "2027-01-01",
+  "venue": "Endocrinology, diabetes & metabolism",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140354",
+  "topic_id": "MED-01",
+  "title": "Response to: DeVries: Comment on \"Roadmap to Fully Closing the Loop to Optimize Health in Type 1 Diabetes\"",
+  "authors": [
+   "Marks BE",
+   "Danne T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140354/",
+  "published": "2026-12-05",
+  "venue": "Diabetes technology & therapeutics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140340",
+  "topic_id": "MED-01",
+  "title": "Hemoglobin A1c Trajectories Following Diagnosis of Type 1 Diabetes in a Cohort of Children from Canada and the United States",
+  "authors": [
+   "Dominguez-Menendez G",
+   "Braschel M",
+   "Panfil K",
+   "Ng C",
+   "Lockee B",
+   "McDonough R",
+   "Bone JN",
+   "Clements M",
+   "Amed S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140340/",
+  "published": "2026-12-05",
+  "venue": "Diabetes technology & therapeutics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140332",
+  "topic_id": "MED-01",
+  "title": "Psychosocial burden of vitiligo compared with type 2 diabetes and hypertension",
+  "authors": [
+   "Meyer E",
+   "Aragon VP",
+   "Peiffer B",
+   "Eleftheriadou V",
+   "Tran VT",
+   "Ezzedine K",
+   "GlObal Vitiligo Atlas (GLOVA)"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140332/",
+  "published": "2026-12-05",
+  "venue": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140285",
+  "topic_id": "MED-01",
+  "title": "Exploring diabetes self-management through a critical health literacy lens: A multi-case study",
+  "authors": [
+   "Cameron D",
+   "Evans J",
+   "Harris F",
+   "Lusher J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140285/",
+  "published": "2026-12-04",
+  "venue": "Contemporary nurse",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140274",
+  "topic_id": "MED-01",
+  "title": "REMD Simulations Suggest a Compensation Mechanism via Regional β-Sheet Redistributions in hIAPP-Tau R3 Cross-Seeding",
+  "authors": [
+   "Mo Y",
+   "Tang G",
+   "Hou Y",
+   "Su R",
+   "Lin R",
+   "Huang Z"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140274/",
+  "published": "2026-12-04",
+  "venue": "Biophysical journal",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140213",
+  "topic_id": "MED-01",
+  "title": "Chrononutrition and circadian dietary alignment in the association between chronotype and diabetes risk",
+  "authors": [
+   "Fernando JF",
+   "Bulan JD",
+   "Juan LMM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140213/",
+  "published": "2026-12-04",
+  "venue": "Chronobiology international",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140083",
+  "topic_id": "MED-01",
+  "title": "Predictors of Time-in-Range During Fully Closed-Loop Insulin Delivery in Youth and Adults With Type 1 Diabetes",
+  "authors": [
+   "Royston C",
+   "Kadiyala N",
+   "Lakshman R",
+   "Evans M",
+   "Thabit H",
+   "Nwokolo M",
+   "Willemsen RH",
+   "Shah P",
+   "Ware J",
+   "Allen JM",
+   "Wilinska ME",
+   "Hartnell S",
+   "Thankamony A",
+   "Hovorka R",
+   "Boughton C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140083/",
+  "published": "2026-12-04",
+  "venue": "Journal of diabetes science and technology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140043",
+  "topic_id": "MED-01",
+  "title": "Over-the-Counter Continuous Glucose Monitoring in People Without Diabetes: What Should We Expect?",
+  "authors": [
+   "Shah VN",
+   "Kerr D",
+   "Klonoff DC"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140043/",
+  "published": "2026-12-04",
+  "venue": "Journal of diabetes science and technology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139846",
+  "topic_id": "MED-01",
+  "title": "Senolytic treatment improves islet transplantation outcomes in preclinical models of diabetes",
+  "authors": [
+   "Iwasaki K",
+   "Carapeto P",
+   "Hollister-Lock J",
+   "Cahill C",
+   "Lagnado AB",
+   "Le S",
+   "Jackson M",
+   "Jurk D",
+   "Tchkonia T",
+   "Tullius SG",
+   "Bonner-Weir S",
+   "Kirkland JL",
+   "Aguayo-Mazzucato C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139846/",
+  "published": "2026-12-04",
+  "venue": "Nature metabolism",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139733",
+  "topic_id": "MED-01",
+  "title": "The Impact of Funding Restrictions on the Prescribing of Sodium-Glucose Cotransporter 2 Inhibitors in Adult Heart Failure Management",
+  "authors": [
+   "Sun A",
+   "Li S",
+   "Lee M",
+   "Ahn J",
+   "Han DY",
+   "Turaga M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139733/",
+  "published": "2026-12-04",
+  "venue": "Heart, lung & circulation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139725",
+  "topic_id": "MED-01",
+  "title": "Raised FIB-4 and kidney outcomes in type 2 diabetes: what would the index add to eGFR and albuminuria? Comment on \"Association of fibrosis-4 index with cardio-cerebro-renal morbidity and mortality in type 2 diabetes beyond liver diseases\"",
+  "authors": [
+   "Hu D",
+   "Tang Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139725/",
+  "published": "2026-12-04",
+  "venue": "Journal of the Formosan Medical Association = Taiwan yi zhi",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139667",
+  "topic_id": "MED-01",
+  "title": "The role of impaired fasting glucose and insulin resistance markers in 20-year cardiovascular risk prediction beyond HellenicSCORE II+: Results from the ATTICA cohort",
+  "authors": [
+   "Papazachariou A",
+   "Filippatos TD",
+   "Chrysohoou C",
+   "Liberopoulos E",
+   "Sfikakis PP",
+   "Pitsavos C",
+   "Tsioufis C",
+   "Barkas F",
+   "Panagiotakos D"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139667/",
+  "published": "2026-12-04",
+  "venue": "Primary care diabetes",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140037",
+  "topic_id": "MED-02",
+  "title": "Hepatitis C in Pregnancy: A Multi-Institutional Analysis of Outcomes and Comorbidities (2014-2024)",
+  "authors": [
+   "Nguyen K",
+   "Kilani Y",
+   "Andes B",
+   "Qureshi K"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140037/",
+  "published": "2026-12-04",
+  "venue": "Journal of women's health (2002)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139074",
+  "topic_id": "MED-02",
+  "title": "Cost-Effectiveness of Perioperative Cefazolin and Indomethacin for Physical Exam-Indicated Cerclage",
+  "authors": [
+   "Ma Santoli C",
+   "Mbata O",
+   "Schroeder B",
+   "Myers E",
+   "Dotters-Katz S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139074/",
+  "published": "2026-12-04",
+  "venue": "American journal of obstetrics & gynecology MFM",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139044",
+  "topic_id": "MED-02",
+  "title": "Development of Longitudinal, Linked Maternal-Infant Cohorts Using the Epic Cosmos Electronic Health Record Dataset",
+  "authors": [
+   "Leonard SA",
+   "Dysart K",
+   "Callahan A",
+   "Siadat S",
+   "Zhang J",
+   "Handley SC",
+   "Huybrechts KF",
+   "Igbinosa II",
+   "Bateman BT"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139044/",
+  "published": "2026-12-04",
+  "venue": "Paediatric and perinatal epidemiology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138977",
+  "topic_id": "MED-02",
+  "title": "Limits of video-based psychoeducation in reducing perioperative anxiety and improving childbirth experience in women undergoing cesarean section",
+  "authors": [
+   "Ilska M",
+   "Brandt-Salmeri A",
+   "Kołodziej-Zaleska A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138977/",
+  "published": "2026-11-28",
+  "venue": "Midwifery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140110",
+  "topic_id": "MED-02",
+  "title": "Ultrasonography predictive nomogram for intrauterine device embedment in peri- and post-menopausal women: a retrospective cohort study",
+  "authors": [
+   "Gao J",
+   "Ye S",
+   "Jiang J",
+   "Cheng W",
+   "Wang S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140110/",
+  "published": "2026-09-14",
+  "venue": "BMC women's health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138632",
+  "topic_id": "MED-03",
+  "title": "Tools and methods for identifying determinants to implement evidence-based innovations in health care settings: a scoping review",
+  "authors": [
+   "Alghaythi KSK",
+   "Duff J",
+   "Abu-Wardeh Y",
+   "Hyam K",
+   "Nebauer M",
+   "Xu HG"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138632/",
+  "published": "2026-12-07",
+  "venue": "JBI evidence implementation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140360",
+  "topic_id": "MED-03",
+  "title": "A Population-Based Analysis of Urethral Stricture and Urinary Incontinence Risk after Surgery for Benign Prostatic Obstruction",
+  "authors": [
+   "Winter L",
+   "Ulkuniemi U",
+   "Kovalainen E",
+   "Kilpeläinen TP",
+   "Rannikko A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140360/",
+  "published": "2026-12-05",
+  "venue": "Journal of endourology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140028",
+  "topic_id": "MED-03",
+  "title": "Real-world achievement of deep remission and barriers to its attainment in inflammatory bowel disease: A single-center prospective cohort study",
+  "authors": [
+   "Harindranath S",
+   "Desai D",
+   "Abraham P",
+   "Patil S",
+   "Dhoble P",
+   "Gupta T",
+   "Mehta N",
+   "Mehendale S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140028/",
+  "published": "2026-12-05",
+  "venue": "Indian journal of gastroenterology : official journal of the Indian Society of Gastroenterology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139954",
+  "topic_id": "MED-03",
+  "title": "Glaucoma and the risk of incident dementia: a systematic review and meta-analysis",
+  "authors": [
+   "Lin LY",
+   "Liu SY",
+   "Yu WT",
+   "Wu JS",
+   "Jeng WJ",
+   "Sun JW",
+   "Yuliani FS",
+   "Tsai CH",
+   "Lin SH"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139954/",
+  "published": "2026-12-05",
+  "venue": "Graefe's archive for clinical and experimental ophthalmology = Albrecht von Graefes Archiv fur klinische und experimentelle Ophthalmologie",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140293",
+  "topic_id": "MED-03",
+  "title": "Pre-Induction Gastric Point-of-Care Ultrasound, Induction Strategy and Peri-Intubation Hypoxemia in Infants Undergoing Pyloromyotomy",
+  "authors": [
+   "Vargas-Patron LA",
+   "Raslan Y",
+   "Duan Q",
+   "Ding L",
+   "Allen I",
+   "Narayanasamy S",
+   "Mecoli M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140293/",
+  "published": "2026-12-04",
+  "venue": "Paediatric anaesthesia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140063",
+  "topic_id": "MED-03",
+  "title": "Sociodemographic disparities in end-of-life care and place of death among individuals with intrahepatic cholangiocarcinoma in Sweden: a nationwide cohort study",
+  "authors": [
+   "Hannon T",
+   "Sandström P",
+   "Strömberg U",
+   "Vaz J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140063/",
+  "published": "2026-12-04",
+  "venue": "BMC gastroenterology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140038",
+  "topic_id": "MED-03",
+  "title": "Self-Reported Oral Frailty and Clinical Oral Function Among Older Adults Attending a Primary Health Care Centre in Suburban Thailand: A Cross-Sectional Study",
+  "authors": [
+   "Ountrongchit H",
+   "Romalee W",
+   "Chaianant N",
+   "Rattanauradinthra A",
+   "Kettratad-Pruksapong M",
+   "Kulvanich S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140038/",
+  "published": "2026-12-04",
+  "venue": "Journal of oral rehabilitation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139982",
+  "topic_id": "MED-03",
+  "title": "A Qualitative Pilot Study Exploring Spiritual Care within Public Psychiatric Hospitals in the United States",
+  "authors": [
+   "Swann LA",
+   "Fitchett G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139982/",
+  "published": "2026-12-04",
+  "venue": "Journal of religion and health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139980",
+  "topic_id": "MED-03",
+  "title": "Examining Health Literacy as a Potential Pathway Associated with Disparities in Hypertension Self-Management",
+  "authors": [
+   "Werthmann DW",
+   "Daniel CL",
+   "Jefferson R",
+   "Perkins A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139980/",
+  "published": "2026-12-04",
+  "venue": "Journal of racial and ethnic health disparities",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139750",
+  "topic_id": "MED-03",
+  "title": "Efficacy of Carboplatin in Patients with Metastatic Castration-resistant Prostate Cancer: Results from the Biomarker-driven, Randomized ProBio Trial",
+  "authors": [
+   "Kristiansen A",
+   "De Laere B",
+   "Crippa A",
+   "Mortezavi A",
+   "Discacciati A",
+   "Persson M",
+   "Johansson S",
+   "Seifert H",
+   "Karlsson CT",
+   "Ullén A",
+   "Haugnes H",
+   "Aksnessaether BY",
+   "Stenner F",
+   "Lumen N",
+   "Olsson M",
+   "Schatteman P",
+   "De Roock W",
+   "Bruwaene SV",
+   "Verbiene I",
+   "Everaert E",
+   "De Maeseneer D",
+   "Andén M",
+   "Enblad G",
+   "Oldenburg J",
+   "Vigmostad MN",
+   "Hjälm-Eriksson ME",
+   "Sautois B",
+   "Strijbos M",
+   "Ghysel C",
+   "Müller C",
+   "Lindberg J",
+   "Eklund M",
+   "Ost P",
+   "Grönberg H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139750/",
+  "published": "2026-12-04",
+  "venue": "European urology oncology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139692",
+  "topic_id": "MED-03",
+  "title": "A WeChat-based Family Resilience Intervention program for parents of children with chronic diseases: A quasi-experimental study",
+  "authors": [
+   "Ren L",
+   "Huang X",
+   "Xia L",
+   "Xu T",
+   "Guo K",
+   "Li W",
+   "Dong C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139692/",
+  "published": "2026-12-04",
+  "venue": "Journal of pediatric nursing",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139660",
+  "topic_id": "MED-03",
+  "title": "Factors Associated With Caregiving Difficulty Among Primary Caregivers of Children With Retinoblastoma: A Cross-Sectional Study",
+  "authors": [
+   "Mi W",
+   "Hua Y",
+   "Zhao P",
+   "Huang P"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139660/",
+  "published": "2026-12-04",
+  "venue": "Journal of clinical nursing",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139332",
+  "topic_id": "MED-03",
+  "title": "A source of extracellular matrix-based biomaterials from TALEN-generated thrombospondin-2 knock out swine",
+  "authors": [
+   "Zhang J",
+   "Huang Y",
+   "Chen Z",
+   "Koes N",
+   "Lancto CA",
+   "Morris AH",
+   "Carlson DF",
+   "Kyriakides TR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139332/",
+  "published": "2026-12-04",
+  "venue": "Acta biomaterialia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139234",
+  "topic_id": "MED-03",
+  "title": "Proportion and correlates of patients diagnosed with adjustment disorder who meet DSM-5 criteria for major depressive disorder in primary care: A cross-sectional study from Singapore",
+  "authors": [
+   "Wong BJS",
+   "Parameswaran TD",
+   "Ong E",
+   "Koh SWC",
+   "Szücs A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139234/",
+  "published": "2026-12-04",
+  "venue": "Journal of affective disorders",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139131",
+  "topic_id": "MED-03",
+  "title": "Predictors of urine culture positivity in women with suspected uncomplicated urinary tract infection: the role of symptoms and urine dipsticks",
+  "authors": [
+   "Monfà R",
+   "Garcia-Sangenis A",
+   "Morros R",
+   "Moragas A",
+   "Sánchez-Calavera MA",
+   "Rodríguez-Barrientos R",
+   "Marín-Cañada J",
+   "Leiva A",
+   "Llor C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139131/",
+  "published": "2026-12-04",
+  "venue": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140061",
+  "topic_id": "MED-04",
+  "title": "Dermatological Illness and Musculoskeletal Injury Incidence Among US National Team Greco-Roman and Freestyle Wrestlers",
+  "authors": [
+   "Ernst AT",
+   "Michaud A",
+   "Anderson T",
+   "Post EG",
+   "Galey J",
+   "Triplett AN",
+   "Vincent HK"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140061/",
+  "published": "2026-12-04",
+  "venue": "Sports health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139150",
+  "topic_id": "MED-04",
+  "title": "Chinese expert consensus on the clinical application of 5-aminolevulinic acid photodynamic therapy for non-melanoma skin cancers (2026 edition)",
+  "authors": [
+   "Zhang G",
+   "Li C",
+   "Song D",
+   "Wan M",
+   "Wang H",
+   "Mu Q",
+   "Fang F",
+   "Shi L",
+   "Zhu H",
+   "Liu J",
+   "Ji C",
+   "Li S",
+   "Li H",
+   "Wu W",
+   "Zhang C",
+   "Chen L",
+   "Chen X",
+   "Zhou C",
+   "Geng S",
+   "Tao J",
+   "Cao X",
+   "Kang X",
+   "Su J",
+   "Yu N",
+   "Man X",
+   "Pan M",
+   "Ju Q",
+   "Gao X",
+   "Chen X",
+   "Wang X"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139150/",
+  "published": "2026-12-04",
+  "venue": "Photodiagnosis and photodynamic therapy",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43134715",
+  "topic_id": "MED-04",
+  "title": "Prostaglandin analogues for eyelash hypotrichosis: an integrated review of mechanisms, clinical trials and cosmetic-use controversies",
+  "authors": [
+   "Nagshabandi LN",
+   "Nagshabandi KN",
+   "Almudimeegh A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43134715/",
+  "published": "2026-11-19",
+  "venue": "Frontiers in ophthalmology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43134920",
+  "topic_id": "MED-04",
+  "title": "Dermoscopy in General Practice: A Retrospective Study of Skin Lesion Assessment, Diagnostic Yield, and Two-Week-Wait (2WW) Referrals",
+  "authors": [
+   "Sivakumar U",
+   "Armstrong Baafour Awuah G",
+   "Siva M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43134920/",
+  "published": "2026-11-02",
+  "venue": "Cureus",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135876",
+  "topic_id": "MED-04",
+  "title": "Mechanisms of kinase inhibitor resistance in subtypes of cutaneous T-cell lymphomas",
+  "authors": [
+   "Yescas JA",
+   "Bunick CG",
+   "Grada A",
+   "Guitart J",
+   "Torres-Cabala CA",
+   "Le Poole IC",
+   "Zhou XA"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135876/",
+  "published": "2026-01-01",
+  "venue": "Frontiers in hematology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139998",
+  "topic_id": "MED-05",
+  "title": "The relation between vitamin D level and vernal keratoconjunctivitis in pediatric patients: a systematic review and meta-analysis",
+  "authors": [
+   "Amaral DC",
+   "Fujimura AY Jr",
+   "da Silva AMP",
+   "Cheidde L",
+   "Carneiro TA",
+   "Leber MHM",
+   "Louzada RN"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139998/",
+  "published": "2026-12-04",
+  "venue": "Journal of ophthalmic inflammation and infection",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139947",
+  "topic_id": "MED-05",
+  "title": "Contrast-enhanced US with sulfur hexafluoride and perfluorobutane for evaluating pediatric focal liver lesions",
+  "authors": [
+   "Chen M",
+   "Wang X",
+   "Tang Z",
+   "Tao H",
+   "Lin Z",
+   "Liu Y",
+   "Wang J",
+   "Zhou W",
+   "Zhou L"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139947/",
+  "published": "2026-12-04",
+  "venue": "European radiology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139710",
+  "topic_id": "MED-05",
+  "title": "Pre-discharge neonatal G6PD status assessment and management in the United States: Implementation considerations for AAP hyperbilirubinemia guidelines",
+  "authors": [
+   "Milburn S",
+   "Glader B",
+   "Bhutani VK"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139710/",
+  "published": "2026-12-04",
+  "venue": "Seminars in perinatology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139523",
+  "topic_id": "MED-06",
+  "title": "Depression and cardiovascular disease among US adults, including those with a history of military service",
+  "authors": [
+   "Ripon RK",
+   "Hossain MJ",
+   "Akter J",
+   "Volquez M",
+   "Prasad N"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139523/",
+  "published": "2026-12-04",
+  "venue": "BMJ military health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139251",
+  "topic_id": "MED-06",
+  "title": "Periprocedural Outcomes of Implantable Hemodynamic Monitoring Device Implantation in Pediatric and Adult Congenital Heart Disease Patients: A Multicenter ACTION Study",
+  "authors": [
+   "Salavitabar A",
+   "Peng DM",
+   "Spinner J",
+   "Amdani S",
+   "Benvenuto V",
+   "Desieghardt A",
+   "Kalb E",
+   "Kroslowitz B",
+   "Mattia D",
+   "Singh N",
+   "Vaughn G",
+   "Yester J",
+   "Young T",
+   "Rosenthal DN",
+   "Lorts A",
+   "Esch JJ"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139251/",
+  "published": "2026-12-04",
+  "venue": "The American journal of cardiology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138659",
+  "topic_id": "MED-06",
+  "title": "Radiation exposure of the central nervous system in medical radiation professionals: reconstructing doses for the French component of the BECOME project",
+  "authors": [
+   "Myssayev A",
+   "Baudin C",
+   "Lestaevel P",
+   "Bernier MO",
+   "Thierry-Chef I"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138659/",
+  "published": "2026-12-04",
+  "venue": "Journal of radiological protection : official journal of the Society for Radiological Protection",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139388",
+  "topic_id": "MED-06",
+  "title": "Incremental discriminative value of multi-regional cardiac CTA radiomics for non-paroxysmal atrial fibrillation: a multicentre retrospective cross-sectional study",
+  "authors": [
+   "Li C",
+   "Bao Z",
+   "Ma G",
+   "He P",
+   "Gong P",
+   "Kukun H",
+   "Nijiati M",
+   "Zhao S",
+   "Wulasihan M",
+   "Wang K"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139388/",
+  "published": "2026-12-02",
+  "venue": "BMJ open",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138501",
+  "topic_id": "MED-06",
+  "title": "Aligning Systems, Trust, and Care Delivery for Telehealth Hypertension Program in Black Americans: A Mixed-Methods Study",
+  "authors": [
+   "Chhetri S",
+   "Manandhar S",
+   "Seals AL",
+   "Taylor Y",
+   "Kramer J",
+   "Pokharel Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138501/",
+  "published": "2026-12-02",
+  "venue": "Journal of public health management and practice : JPHMP",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140256",
+  "topic_id": "MED-06",
+  "title": "Cardiovascular prevention in transgender individuals receiving gender-affirming hormone therapy: clinical implications and risk stratification",
+  "authors": [
+   "Sciomer S",
+   "Moscucci F",
+   "Renda G",
+   "Paolillo S",
+   "Sinagra G",
+   "Mattioli AV",
+   "working group ‘Gender Cardiovascular Disease’ of the Italian Society of Cardiology"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140256/",
+  "published": "2026-12-01",
+  "venue": "Journal of cardiovascular medicine (Hagerstown, Md.)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140252",
+  "topic_id": "MED-06",
+  "title": "Infections and cardiovascular risk: evidence and clinical implementation of vaccination",
+  "authors": [
+   "Biber M",
+   "Bressan M",
+   "Manfrin L",
+   "Salvador A",
+   "Tomao F",
+   "Viotto L",
+   "Fabris E",
+   "Carugo S",
+   "Calabrò P",
+   "Paolillo S",
+   "Rizzo C",
+   "Tafuri S",
+   "Patti G",
+   "Filardi PP",
+   "Migliore G",
+   "Sinagra G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140252/",
+  "published": "2026-12-01",
+  "venue": "Journal of cardiovascular medicine (Hagerstown, Md.)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140251",
+  "topic_id": "MED-06",
+  "title": "Cardiovascular-kidney disease in the new European Society of Cardiology 2026 guidelines: from parallel conditions to integrated care",
+  "authors": [
+   "Verdecchia P",
+   "Di Pasquale G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140251/",
+  "published": "2026-12-01",
+  "venue": "Journal of cardiovascular medicine (Hagerstown, Md.)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43134883",
+  "topic_id": "MED-06",
+  "title": "Optimising patient management in mitral regurgitation beyond technological innovations: a set of proposed actions of a structured expert consensus",
+  "authors": [
+   "Campelos P",
+   "Díaz JF",
+   "López-Haldón J",
+   "Nombela-Franco L",
+   "Pinar E",
+   "González-Pinto Á",
+   "Reina M",
+   "Tarrío R",
+   "Vidal L",
+   "Lorenzo-Herrero S",
+   "Morán Á",
+   "Zamora V",
+   "Mengual M",
+   "González P",
+   "Cuervo J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43134883/",
+  "published": "2026-11-19",
+  "venue": "Frontiers in cardiovascular medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139003",
+  "topic_id": "MED-06",
+  "title": "Axial vs multiplanar reformatted computed tomography (CT) measurement of the main pulmonary artery: a six-reader reproducibility study",
+  "authors": [
+   "Leao Filho H",
+   "Valadares C",
+   "Sousa de Castro M",
+   "Carraro MR",
+   "de Tarso Oliveira Cantoni S",
+   "Skaf AY",
+   "Jasinovodolinski D"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139003/",
+  "published": "2026-11-13",
+  "venue": "Clinical radiology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43134932",
+  "topic_id": "MED-07",
+  "title": "Down syndrome regression disorder responsive to immunoglobulin modulation therapy",
+  "authors": [
+   "Kaliakatsos M",
+   "Cheng IL",
+   "Simmonds E",
+   "Liew A",
+   "van den Broucke O",
+   "Mankad K",
+   "Seenivasan A",
+   "Rachamim E",
+   "Zaman S",
+   "Laxaman J",
+   "Santosh P",
+   "Molloy EJ",
+   "Gilmour K",
+   "Davis M",
+   "Barcenilla A",
+   "Vazouras K",
+   "Elfeky R",
+   "Kusters MA"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43134932/",
+  "published": "2026-11-19",
+  "venue": "Frontiers in immunology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43134803",
+  "topic_id": "MED-07",
+  "title": "MSTO1-related disease due to one novel and one reported compound heterozygous MSTO1 variants: a case report and literature review",
+  "authors": [
+   "Zhou Y",
+   "Li Y",
+   "Li G",
+   "Niu Y",
+   "Jiao S",
+   "Li C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43134803/",
+  "published": "2026-11-19",
+  "venue": "Frontiers in genetics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135407",
+  "topic_id": "MED-07",
+  "title": "Seizure Control, Tolerability, and Direct Drug Cost of Lamotrigine Versus Carbamazepine in Adults With Focal Epilepsy in a Randomized Open-Label Trial in Bangladesh",
+  "authors": [
+   "Osman M",
+   "Islam MA",
+   "Abdullah MAA",
+   "Urmi MI",
+   "Akhter S",
+   "Akter J",
+   "Aurpa NN",
+   "Rupsa MS",
+   "Ahmed KGU",
+   "Mahmud R"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135407/",
+  "published": "2026-11-03",
+  "venue": "Cureus",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135781",
+  "topic_id": "MED-07",
+  "title": "Association of short sleep combined with obesity with dementia risk",
+  "authors": [
+   "Park HK",
+   "Frank P",
+   "Ren L",
+   "Pentti J",
+   "Kivimäki M",
+   "Livingston G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135781/",
+  "published": "2026-01-01",
+  "venue": "Nature progress. Brain health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135298",
+  "topic_id": "MED-07",
+  "title": "Neuroimaging correlates across brain disorders in a large, demographically diverse, real-world clinical cohort",
+  "authors": [
+   "Belessiotis-Richards C",
+   "Islam S",
+   "Váša F",
+   "Stewart R",
+   "Livingston G",
+   "Leech R",
+   "Venkataraman AV"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135298/",
+  "published": "2026-01-01",
+  "venue": "Nature progress. Brain health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43134485",
+  "topic_id": "MED-07",
+  "title": "Early life ventricular enlargement precedes emergence of autistic traits",
+  "authors": [
+   "Kyriakopoulou V",
+   "Uus A",
+   "Darki F",
+   "Javed A",
+   "Blackmore CE",
+   "Morgan T",
+   "Batalle D",
+   "Deprez M",
+   "Dong Y",
+   "Eddison M",
+   "Pote I",
+   "Dimitrova R",
+   "Ambler SJ",
+   "Powner MB",
+   "Begum-Ali J",
+   "Pasco G",
+   "Akolekar R",
+   "Jones EJH",
+   "Johnson MH",
+   "Charman T",
+   "Edwards AD",
+   "Arichi T",
+   "Murphy DGM",
+   "Falck-Ytter T",
+   "Rutherford MA",
+   "McAlonan GM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43134485/",
+  "published": "2026-01-01",
+  "venue": "Nature progress. Brain health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140349",
+  "topic_id": "MED-08",
+  "title": "Making the Implicit Explicit: Teaching Clinical Reasoning in Psychiatry",
+  "authors": [
+   "Aroori P",
+   "Zhang Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140349/",
+  "published": "2027-02-01",
+  "venue": "The clinical teacher",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139656",
+  "topic_id": "MED-08",
+  "title": "Camptocormia as the presenting motor manifestation of amyotrophic lateral sclerosis-frontotemporal dementia overlap syndrome",
+  "authors": [
+   "White LM",
+   "Athersmith J",
+   "Chhetri SK"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139656/",
+  "published": "2026-12-04",
+  "venue": "Practical neurology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138914",
+  "topic_id": "MED-08",
+  "title": "Time from hospital admission to consultation-liaison psychiatry assessment: A retrospective observational study of clinical and healthcare-related factors associated with earlier and later referral",
+  "authors": [
+   "Bardón EL",
+   "Muñoz MM",
+   "Pato CF",
+   "Lema PG",
+   "García YB",
+   "Perea PF"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138914/",
+  "published": "2026-12-03",
+  "venue": "Journal of psychosomatic research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139763",
+  "topic_id": "MED-08",
+  "title": "Improving care of adults with intellectual and developmental disabilities in general hospitals: Defining the problem and charting a way forward",
+  "authors": [
+   "Thakur A",
+   "Sockalingam S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139763/",
+  "published": "2026-12-02",
+  "venue": "Journal of psychosomatic research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139418",
+  "topic_id": "MED-08",
+  "title": "Efficacy and safety of add-on magnesium bisglycinate in major depressive disorder (DReAM-BiG): protocol for a randomised, double-blind, placebo-controlled trial",
+  "authors": [
+   "Akella A",
+   "Mishra A",
+   "Mohapatra D",
+   "Mishra BR",
+   "Hota D",
+   "Maiti R"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139418/",
+  "published": "2026-12-02",
+  "venue": "BMJ open",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43137254",
+  "topic_id": "MED-08",
+  "title": "Abstract Supplement: Basic Science and Pathogenesis",
+  "authors": [
+   "Ramos AA",
+   "de Carvalho Pelegrini LN",
+   "Zucato MCR",
+   "Victoriano PHM",
+   "Alexandre-Silva V",
+   "Grigoli MM",
+   "Manzine PR",
+   "Cominetti C",
+   "Cominetti MR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43137254/",
+  "published": "2026-12-01",
+  "venue": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43134765",
+  "topic_id": "MED-08",
+  "title": "Balancing risk and resilience: strengthening forensic psychiatry systems in West Africa",
+  "authors": [
+   "Quao EO",
+   "Fiagbe D",
+   "Ohene SK",
+   "Appiah EM",
+   "Mate-Kole CC"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43134765/",
+  "published": "2026-11-19",
+  "venue": "Frontiers in psychiatry",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139478",
+  "topic_id": "MED-09",
+  "title": "Corrigendum to \"CLEC3B overexpression suppresses malignant phenotypes of tongue squamous cell carcinoma cells via caspase-1/GSDMD-associated pyroptosis\" [Translational Oncology 75 (2027) 103124]",
+  "authors": [
+   "Fu K",
+   "Wang W",
+   "Qu Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139478/",
+  "published": "2027-01-01",
+  "venue": "Translational oncology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140032",
+  "topic_id": "MED-09",
+  "title": "[Expert consensus on the diagnosis and targeted treatment for human epidermal growth factor receptor 2-altered colorectal cancer (2026 edition)]",
+  "authors": [
+   "Colorectal Cancer Committee of Chinese Society of Clinical Oncology"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140032/",
+  "published": "2026-12-05",
+  "venue": "Zhonghua wei chang wai ke za zhi = Chinese journal of gastrointestinal surgery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139989",
+  "topic_id": "MED-09",
+  "title": "AI Is Not a Nurse: Teaching Patients to Use Artificial Intelligence Safely During Cancer Care",
+  "authors": [
+   "Suksatan W"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139989/",
+  "published": "2026-12-05",
+  "venue": "Journal of cancer education : the official journal of the American Association for Cancer Education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139496",
+  "topic_id": "MED-09",
+  "title": "Toward Decentralized Proteome-Guided Precision Oncology: A Multicenter Proteomic Congruency Study",
+  "authors": [
+   "Roux-Dalvai F",
+   "Wybenga-Groot LE",
+   "Goebeler V",
+   "Conrrero A",
+   "Wu Z",
+   "Ferguson KM",
+   "Simpson CD",
+   "Savoie C",
+   "Déry MA",
+   "Jallabert C",
+   "Bories P",
+   "Ergin EK",
+   "Trifiro FA",
+   "Jayousi F",
+   "Myung J",
+   "Santiago R",
+   "Bush JW",
+   "Ramphal R",
+   "Brunet MA",
+   "Sirois I",
+   "Moran MF",
+   "Droit A",
+   "Lange PF"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139496/",
+  "published": "2026-12-05",
+  "venue": "Journal of proteome research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140100",
+  "topic_id": "MED-09",
+  "title": "Clinical case discussions in oncology: a near-peer-teaching model integrating undergraduate medical students and resident physicians",
+  "authors": [
+   "Puhr HC",
+   "Jeryczynski G",
+   "Mair MJ",
+   "Starzer AM",
+   "Steindl A",
+   "Minichsdorfer C",
+   "Rausch C",
+   "Preusser M",
+   "Fischer MR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140100/",
+  "published": "2026-12-04",
+  "venue": "BMC medical education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140096",
+  "topic_id": "MED-09",
+  "title": "A tertiary pediatric center's experience of ovarian juvenile granulosa cell tumor: a retrospective cohort",
+  "authors": [
+   "Taher H",
+   "Van Heurn E",
+   "Ali A",
+   "Khalil S",
+   "Saadeldin Y",
+   "ElBoraie A",
+   "Mahmoud M",
+   "Younis A",
+   "Elbarbary M",
+   "Ibrahim M",
+   "Tawfik S",
+   "Lymona A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140096/",
+  "published": "2026-12-04",
+  "venue": "BMC pediatrics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139744",
+  "topic_id": "MED-09",
+  "title": "Restoration oncology: improving cancer treatment using restoration ecology",
+  "authors": [
+   "Fox JA",
+   "Pradelli F",
+   "Love AE",
+   "Mirza AS",
+   "Brown JS",
+   "West J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139744/",
+  "published": "2026-12-04",
+  "venue": "Trends in cancer",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139690",
+  "topic_id": "MED-09",
+  "title": "Nurse-led interventions significantly improve quality of life and reduce symptom burden in adolescents undergoing Cancer treatment: A systematic reviews and a meta-analysis",
+  "authors": [
+   "Remziye Semerci Şahin",
+   "Behice Belkıs Çalışkan",
+   "Pars H",
+   "Tuğba Sarı",
+   "Perihan Güner"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139690/",
+  "published": "2026-12-04",
+  "venue": "Journal of pediatric nursing",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139419",
+  "topic_id": "MED-09",
+  "title": "An integrated care coach-enabled palliative surgical oncology and rehabilitation care model for patients undergoing cancer surgery: study protocol for a randomised controlled trial",
+  "authors": [
+   "Ng XYP",
+   "Ong WS",
+   "Lim ML",
+   "Tan IJH",
+   "Lee GT",
+   "Ho H",
+   "Neo PSH",
+   "Ho S",
+   "Ramalingam MB",
+   "Bernacki R",
+   "Cooper Z",
+   "Wong SMJ"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139419/",
+  "published": "2026-12-04",
+  "venue": "BMJ open",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139206",
+  "topic_id": "MED-09",
+  "title": "Childhood Cancer Care during Armed Conflict. Clinical Evidence and Policy Lessons from Displaced Children from Gaza",
+  "authors": [
+   "Rihani R",
+   "Sullivan R",
+   "Mansour A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139206/",
+  "published": "2026-12-04",
+  "venue": "Journal of cancer policy",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139367",
+  "topic_id": "MED-10",
+  "title": "Dual-Functional Quaternary Ammonium Nucleating Agents Balance Crystallization and Antibacterial Activity in Piezoelectric PLA Wound Dressings",
+  "authors": [
+   "Wang C",
+   "Yang Y",
+   "Liu Q",
+   "Pan W",
+   "An H",
+   "Liu J",
+   "Li Y",
+   "Leng X"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139367/",
+  "published": "2026-12-07",
+  "venue": "ACS applied materials & interfaces",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140268",
+  "topic_id": "MED-10",
+  "title": "Cryptococcal Meningitis in an Apparently Immunocompetent Patient With a Ventriculoatrial Shunt: Diagnostic Challenges of Negative Serum Cryptococcal Antigen",
+  "authors": [
+   "Nuaimi M",
+   "Ubosy S",
+   "Behjatnia H",
+   "Couto P",
+   "Crespo A",
+   "Madruga M",
+   "Carlan SJ"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140268/",
+  "published": "2026-12-05",
+  "venue": "The American journal of case reports",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140212",
+  "topic_id": "MED-10",
+  "title": "Desensitization in HLA-Incompatible Kidney Transplants: A Retrospective Cohort Study",
+  "authors": [
+   "Copur S",
+   "Altindal M",
+   "Goren HK",
+   "Aslanhan U",
+   "Karatas C",
+   "Akyollu B",
+   "Uzunalan M",
+   "Baydar DE",
+   "Süsal C",
+   "Kocak B",
+   "Covic A",
+   "Kanbay M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140212/",
+  "published": "2026-12-05",
+  "venue": "Journal of nephrology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139848",
+  "topic_id": "MED-10",
+  "title": "Non-infectious sarcoid-like inflammatory granulomatous conditions (NSIGC) with Immune checkpoint inhibitors for cancer: results from International ICARUS consortium",
+  "authors": [
+   "Aijaz A",
+   "Bibi A",
+   "Vardi I",
+   "Fayaz F",
+   "Zaman U",
+   "Ashraf A",
+   "Bar J",
+   "Cohen RM",
+   "Urban D",
+   "Tanwir H",
+   "Nuh M",
+   "Rost M",
+   "Acker F",
+   "Kleemann J",
+   "Smith H",
+   "Owen DH",
+   "Ho K",
+   "Machaalani M",
+   "El Hajj Chehade R",
+   "Choueiri TK",
+   "Darwin AH",
+   "Funchain P",
+   "So ACP",
+   "Karapanagiotou E",
+   "Santis G",
+   "Vilbert M",
+   "Merkin R",
+   "Reynolds KL",
+   "Kankaria RA",
+   "Johnson DB",
+   "Vitzthum von Eckstaedt H",
+   "Singh N",
+   "O'Connor ML",
+   "O'Reilly D",
+   "Naidoo J",
+   "Kataria N",
+   "Agarwal M",
+   "Pannu S",
+   "Baena J",
+   "Benavides Mañas PD",
+   "Citarella F",
+   "de Rosa F",
+   "Spagnolo F",
+   "Sobocki BK",
+   "Tomasik B",
+   "Arnold L",
+   "Heinzerling L",
+   "Raslan S",
+   "Abu Rous F",
+   "Abdel-Wahab N",
+   "Naqash AR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139848/",
+  "published": "2026-12-05",
+  "venue": "British journal of cancer",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139811",
+  "topic_id": "MED-10",
+  "title": "Beyond anti-fungal defence: the expanding roles of DECTIN-1 in immunity and disease",
+  "authors": [
+   "Turnbull C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139811/",
+  "published": "2026-12-05",
+  "venue": "Communications biology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140261",
+  "topic_id": "MED-10",
+  "title": "Congenital mesoblastic nephroma in a premature infant presenting with neonatal hypertension: A case report",
+  "authors": [
+   "Taha H",
+   "Rueff D"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140261/",
+  "published": "2026-12-04",
+  "venue": "Journal of neonatal-perinatal medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139909",
+  "topic_id": "MED-10",
+  "title": "Phytoplankton overwintering strategies in the central Arctic Ocean",
+  "authors": [
+   "Hoppe CJM",
+   "Toseland A",
+   "Müller O",
+   "Kraberg A",
+   "Schulz K",
+   "Lebreton B",
+   "Fong AA",
+   "Olsen LM",
+   "Torstensson A",
+   "Snoeijs Leijonmalm P",
+   "Chamberlain E",
+   "Droste ES",
+   "Balmonte JP",
+   "Eggers SL",
+   "Schmidt K",
+   "Boulton W",
+   "Koch BP",
+   "Zeppenfeld S",
+   "Gradinger R",
+   "Metfies K",
+   "Mock T",
+   "Rost B"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139909/",
+  "published": "2026-12-04",
+  "venue": "Nature ecology & evolution",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139884",
+  "topic_id": "MED-10",
+  "title": "Photopolymerization-based in vivo printing of organic bioelectronics",
+  "authors": [
+   "Ge Z",
+   "Tsang CY",
+   "Lv S",
+   "Liang Q",
+   "Jin Y",
+   "Wu Z",
+   "Fan S",
+   "Wang Z",
+   "Li Z",
+   "Pan S",
+   "Wu J",
+   "Zhang C",
+   "Liu Y",
+   "Zhao J",
+   "Gao B",
+   "Zhang Y",
+   "Yu H",
+   "Liu L",
+   "Wang Z",
+   "Lim CT"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139884/",
+  "published": "2026-12-04",
+  "venue": "Nature materials",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139696",
+  "topic_id": "MED-10",
+  "title": "Corrigendum to \"Salvianolic acid A inhibits pseudorabies virus infection by directly inactivating the virus particle\" [Phytomedicine 134 (2024) 156015]",
+  "authors": [
+   "Chen Z",
+   "Lia D",
+   "Wang T",
+   "Li Y",
+   "Qin P",
+   "Zhu H",
+   "Zhang M",
+   "Li W",
+   "Yu L",
+   "Duan H",
+   "Chen L",
+   "Li Y",
+   "Zheng G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139696/",
+  "published": "2026-12-04",
+  "venue": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139583",
+  "topic_id": "MED-10",
+  "title": "Phoenix Sepsis Score, pSOFA and SIRS for prognosis in children with suspected infection: a multicentre study with neonatology and haematology subgroup analyses",
+  "authors": [
+   "Ru X",
+   "Liu R",
+   "Yang Z",
+   "Huang C",
+   "Zhang C",
+   "Li T",
+   "Yang J",
+   "Liu Y",
+   "Cui X",
+   "Chen H",
+   "Zhou X",
+   "Wu J",
+   "Yu R",
+   "Ma Z",
+   "Yuan B",
+   "Tang F",
+   "Gong X",
+   "Lv X",
+   "Zeng Q",
+   "Ling P",
+   "Zhang X",
+   "Wang J",
+   "Cheng F",
+   "Huang S",
+   "Zhu H",
+   "Shao X",
+   "Chi K",
+   "Liu G",
+   "Zhou Z",
+   "Liu X",
+   "Ye Q"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139583/",
+  "published": "2026-12-04",
+  "venue": "Archives of disease in childhood",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139516",
+  "topic_id": "MED-10",
+  "title": "[Clinical efficacy analysis of endoscopic management for craniovertebral junction chordomas]",
+  "authors": [
+   "Zhang Q",
+   "Ma Y",
+   "Zhai X",
+   "Li HY",
+   "Zheng ND",
+   "Wu YS",
+   "Xue K",
+   "Yu HX",
+   "Shi MG",
+   "Liu W",
+   "Zhai PF",
+   "Zhang JL",
+   "Tong XG",
+   "Liu G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139516/",
+  "published": "2026-12-04",
+  "venue": "Zhonghua er bi yan hou tou jing wai ke za zhi = Chinese journal of otorhinolaryngology head and neck surgery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139486",
+  "topic_id": "MED-10",
+  "title": "Inhaled sargramostim (rhu-GM-CSF) in groups of healthy and intensive care unit participants to study alveolar macrophage function (INSIGHT-AM): study protocol for a randomised controlled phase 2a trial",
+  "authors": [
+   "Davidson RCH",
+   "Scott J",
+   "Thompson JH",
+   "Lake CJ",
+   "Bhattacharjee P",
+   "Hellyer TP",
+   "Sendama W",
+   "Garner F",
+   "Anderson N",
+   "Forrest IA",
+   "Lambrecht BN",
+   "Conway Morris A",
+   "Felton TW",
+   "Rostron AJ",
+   "Simpson AJ"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139486/",
+  "published": "2026-12-04",
+  "venue": "BMJ open respiratory research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139389",
+  "topic_id": "MED-10",
+  "title": "Group psychotherapy interventions for promoting the uptake of pre-exposure prophylaxis among men who have sex with men: a scoping review protocol",
+  "authors": [
+   "Mhlari DB",
+   "Mokgatle MM",
+   "Smuts H",
+   "Seretlo RJ"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139389/",
+  "published": "2026-12-04",
+  "venue": "BMJ open",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139147",
+  "topic_id": "MED-11",
+  "title": "Comparative Efficacy of Selected Non-surgical Treatments for Hip Osteoarthritis Across Multiple Time Windows: A Systematic Review and Network Meta-analysis of 35 Randomized Trials",
+  "authors": [
+   "Zhou YK",
+   "Chen DF",
+   "Zhang C",
+   "Liang YC"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139147/",
+  "published": "2026-12-04",
+  "venue": "Complementary therapies in medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139085",
+  "topic_id": "MED-11",
+  "title": "Known-Groups Validity of Standardized Rehabilitation Intervention Categories Across Disease and Functional Status in Inpatient Care",
+  "authors": [
+   "Kinoshita S",
+   "Shiota S",
+   "Mikami Y",
+   "Yoshikawa K",
+   "Asaeda M",
+   "Ueda K",
+   "Yoshida K",
+   "Sawada K",
+   "Nishiyama K",
+   "Nakayama Y",
+   "Shimizu M",
+   "Kitamura S",
+   "Akita T",
+   "Kubo T",
+   "Sasaki N",
+   "Momosaki R",
+   "Niimi M",
+   "Nishimura Y",
+   "Mikami Y",
+   "Otaka Y",
+   "Abo M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139085/",
+  "published": "2026-12-04",
+  "venue": "Archives of physical medicine and rehabilitation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140193",
+  "topic_id": "MED-11",
+  "title": "Life quality and depression in mothers of children with spina bifida: A cross-sectional study",
+  "authors": [
+   "Tıkaç G",
+   "Kavlak E",
+   "Altın FN",
+   "Kavlak E",
+   "Ök N"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140193/",
+  "published": "2026-09-16",
+  "venue": "BMC psychology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140288",
+  "topic_id": "MED-12",
+  "title": "Real-World Treatment Outcomes of Intravesical Dimethyl Sulfoxide Treatment and Endoscopic Surgery in Patients With Interstitial Cystitis: A Retrospective Observational Study",
+  "authors": [
+   "Kontani H",
+   "Saito T",
+   "Minagawa T",
+   "Matsubayashi R",
+   "Imamura T",
+   "Akiyama Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140288/",
+  "published": "2027-01-01",
+  "venue": "Lower urinary tract symptoms",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139785",
+  "topic_id": "MED-12",
+  "title": "Comparison of Outcomes and Complications After Anterior Shoulder Bony Stabilization Procedures: A Matched Comparison Between Latarjet and Distal Tibia Allograft Fixation",
+  "authors": [
+   "Lehane KM",
+   "Vallurupalli N",
+   "Colasanti CA",
+   "Bi AS",
+   "Ragland D",
+   "Cecora A",
+   "Lamba S",
+   "Morgan A",
+   "Jazrawi LM",
+   "Virk MS"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139785/",
+  "published": "2026-12-15",
+  "venue": "The Journal of the American Academy of Orthopaedic Surgeons",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139784",
+  "topic_id": "MED-12",
+  "title": "The Economic Impact of Childrearing During Orthopaedic Surgery Residency Training",
+  "authors": [
+   "Ferdon RJ",
+   "Ravinsky RA",
+   "Slone HS",
+   "Leddy LR",
+   "Silvestre J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139784/",
+  "published": "2026-12-15",
+  "venue": "The Journal of the American Academy of Orthopaedic Surgeons",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140346",
+  "topic_id": "MED-12",
+  "title": "The Role of Piriform Aperture Narrowing in Adult Functional Nasal Surgery",
+  "authors": [
+   "Powszok R",
+   "Jeong J",
+   "Nesemeier R",
+   "Smith R",
+   "Revenaugh P",
+   "Eggerstedt M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140346/",
+  "published": "2026-12-05",
+  "venue": "Facial plastic surgery & aesthetic medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140324",
+  "topic_id": "MED-12",
+  "title": "Disease Severity Shapes Textbook Outcome After Emergency Appendectomy",
+  "authors": [
+   "Perini D",
+   "Martellucci J",
+   "Scheiterle M",
+   "Prosperi P"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140324/",
+  "published": "2026-12-05",
+  "venue": "ANZ journal of surgery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139964",
+  "topic_id": "MED-12",
+  "title": "Prefecture-level uptake of robot-assisted colectomy in Japan: association with prior robotic rectal surgery activity in NDB open data",
+  "authors": [
+   "Sato M",
+   "Tatsuta K",
+   "Shimizu M",
+   "Sugiyama K",
+   "Sakata M",
+   "Akai T",
+   "Takeuchi H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139964/",
+  "published": "2026-12-05",
+  "venue": "Journal of robotic surgery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139961",
+  "topic_id": "MED-12",
+  "title": "Osteonecrosis of the jaw during treatment with the anti-IL-17​A antibody secukinumab: report of two cases",
+  "authors": [
+   "Rothweiler R",
+   "Brandenburg LS",
+   "Floegel E",
+   "Metzger MC",
+   "Schmelzeisen R",
+   "Wüster J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139961/",
+  "published": "2026-12-05",
+  "venue": "Oral and maxillofacial surgery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139145",
+  "topic_id": "MED-13",
+  "title": "FDA-Authorized AI-Enabled Gastroenterology Devices Converge on a Narrow Predicate Base with Limited Clinical Evidence",
+  "authors": [
+   "Ketchem CJ",
+   "Izda V",
+   "Kang AJ",
+   "Kho A",
+   "Pandolfino JE"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139145/",
+  "published": "2026-12-04",
+  "venue": "Gastroenterology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139842",
+  "topic_id": "MED-14",
+  "title": "Minimum viable space ophthalmology: a capability framework for ocular risk across mission classes",
+  "authors": [
+   "Bair H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139842/",
+  "published": "2026-12-04",
+  "venue": "NPJ microgravity",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139122",
+  "topic_id": "MED-14",
+  "title": "Reducing time to follow-up after missed appointments in high-risk pediatric patients",
+  "authors": [
+   "Shabto JM",
+   "Valenzuela IA",
+   "Horowitz J",
+   "Rosenberg S",
+   "Talsania S",
+   "Chen R",
+   "Cioffi GA",
+   "Harizman N"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139122/",
+  "published": "2026-12-04",
+  "venue": "Journal of AAPOS : the official publication of the American Association for Pediatric Ophthalmology and Strabismus",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139041",
+  "topic_id": "MED-14",
+  "title": "[Treatment of Choroidal Neovascularization Associated with Angioid Streaks (AS) Caused by Pseudoxanthoma Elasticum (PXE) and Other Causes - Statement of the German Society of Ophthalmology (DOG), the German Retina Society (RG) and the German Professional Association of Ophthalmologists (BVA). Status: 22 April 2026]",
+  "authors": [
+   "Pfau K",
+   "Bertram B",
+   "Issa PC",
+   "Claessens D",
+   "Dysli C",
+   "Feltgen N",
+   "Finger R",
+   "Hoerauf H",
+   "Holz FG"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139041/",
+  "published": "2026-11-01",
+  "venue": "Klinische Monatsblatter fur Augenheilkunde",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139510",
+  "topic_id": "MED-15",
+  "title": "Laryngeal lipoid proteinosis: in-office transnasal laryngoscopy and blue laser ablation",
+  "authors": [
+   "Wcislo KM",
+   "Watters C",
+   "Watson N",
+   "Butler T",
+   "Karagama Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139510/",
+  "published": "2026-12-04",
+  "venue": "BMJ case reports",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138636",
+  "topic_id": "MED-15",
+  "title": "Hyperbaric Oxygen as Third-Line Treatment for Sudden Sensorineural Hearing Loss After Failed Steroid Therapy",
+  "authors": [
+   "Yehuda T",
+   "Israeli O",
+   "Wolf S",
+   "Avraham E",
+   "Salem R",
+   "Sichel JY",
+   "Perez R",
+   "Shaul C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138636/",
+  "published": "2026-12-04",
+  "venue": "Otology & neurotology : official publication of the American Otological Society, American Neurotology Society [and] European Academy of Otology and Neurotology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139949",
+  "topic_id": "MED-16",
+  "title": "Comment on \"The rise of artificial intelligence and machine learning in urology: a bibliometric analysis of publication trends, collaborative networks and emerging themes\"",
+  "authors": [
+   "Akshay CM",
+   "Chowdary PKP"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139949/",
+  "published": "2026-12-04",
+  "venue": "World journal of urology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140259",
+  "topic_id": "MED-17",
+  "title": "Peripheral nerve stimulation to treat post-hysterectomy ilioinguinal neuralgia: A case report",
+  "authors": [
+   "Arif T",
+   "Aboujaoude A",
+   "Saab SS",
+   "Bawany MH"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140259/",
+  "published": "2026-12-04",
+  "venue": "International journal of gynaecology and obstetrics: the official organ of the International Federation of Gynaecology and Obstetrics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139648",
+  "topic_id": "MED-17",
+  "title": "Brain-wide activity mapping distinguishes subcortical recruitment in isoflurane and wakefulness states",
+  "authors": [
+   "Neiswanger C",
+   "Schneider KN",
+   "MacMillen LK",
+   "Murry AD",
+   "Szelenyi ER",
+   "Navarrete J",
+   "Nota M",
+   "Lazaro H",
+   "Shin CC",
+   "Zhang J",
+   "Apley EA",
+   "Zhang Y",
+   "Diaz C",
+   "Goodwin NL",
+   "Jin M",
+   "Nilsson S",
+   "Ishii KK",
+   "Stuber GD",
+   "Bruchas MR",
+   "Golden SA",
+   "Heshmati M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139648/",
+  "published": "2026-12-04",
+  "venue": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138909",
+  "topic_id": "MED-17",
+  "title": "Autonomic dysreflexia with neuraxial labor analgesia among women with spinal cord injury: a secondary analysis of the international SCI-UP survey study (2019-2021)",
+  "authors": [
+   "Saliba E",
+   "Mazzia C",
+   "Berndl A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138909/",
+  "published": "2026-12-01",
+  "venue": "International journal of obstetric anesthesia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43137304",
+  "topic_id": "MED-17",
+  "title": "Abstract Supplement: Basic Science and Pathogenesis",
+  "authors": [
+   "Ramirez SD",
+   "Edwards GA 3rd",
+   "Harrison D",
+   "Soto C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43137304/",
+  "published": "2026-12-01",
+  "venue": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139758",
+  "topic_id": "MED-18",
+  "title": "Are Differences in CT Reporting Turnaround Time Really About Training Level? A Retrospective Analysis of Two Canadian Teaching Hospitals",
+  "authors": [
+   "Abdulkarim S",
+   "Nicolaou S",
+   "Li J",
+   "Singh S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139758/",
+  "published": "2026-12-04",
+  "venue": "Academic radiology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135643",
+  "topic_id": "MED-18",
+  "title": "Facet Joint Septic Arthritis: A 26-Year Mayo Clinic Experience",
+  "authors": [
+   "Pourghazi F",
+   "Matsuo T",
+   "Petri F",
+   "McHugh JW",
+   "Tande AJ",
+   "Alavi SMA",
+   "Freedman BA",
+   "Nassr A",
+   "Berbari EF"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135643/",
+  "published": "2026-11-24",
+  "venue": "Open forum infectious diseases",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135551",
+  "topic_id": "MED-18",
+  "title": "The role of the clinical pharmacist in contrast media safety assessment",
+  "authors": [
+   "Kovačević T",
+   "Stijaković J",
+   "Barišić V",
+   "Miljković B",
+   "Vučićević K",
+   "Kovačević SV",
+   "Kovačević P",
+   "Škrbić R",
+   "Vujnović S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135551/",
+  "published": "2026-11-26",
+  "venue": "Exploratory research in clinical and social pharmacy",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135919",
+  "topic_id": "MED-18",
+  "title": "Integrating ultrasound radiomics with clinical features for thyroid nodule malignancy prediction: a comparative analysis with ACR-TIRADS and C-TIRADS",
+  "authors": [
+   "Chen L",
+   "Jiaojiao G",
+   "Xiaoting Y",
+   "Zhuoga G",
+   "Wenmin C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135919/",
+  "published": "2026-11-30",
+  "venue": "Gland surgery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135546",
+  "topic_id": "MED-18",
+  "title": "Artificial intelligence applications in hepatocellular carcinoma: current evidence, clinical implications, and future directions",
+  "authors": [
+   "Al-Gizey N",
+   "Aldroubi Y",
+   "Alabed Z",
+   "Mustafa N",
+   "Al-Najjar E",
+   "Ismail M",
+   "Shaath M",
+   "Hamdaneh Y",
+   "Esmail A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135546/",
+  "published": "2026-11-19",
+  "venue": "Frontiers in oncology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43133328",
+  "topic_id": "MED-18",
+  "title": "Investigating the sensitivity of portable ultrasound probe to detect carotid artery calcification compared to CBCT",
+  "authors": [
+   "Asaadi R",
+   "Ghafari R",
+   "Torkzadeh A",
+   "Raafat S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43133328/",
+  "published": "2026-09-15",
+  "venue": "BMC oral health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43133515",
+  "topic_id": "MED-18",
+  "title": "Image quality benchmark test of a novel all-in-one integrated CT-Linac system",
+  "authors": [
+   "Zhang X",
+   "Wang M",
+   "Pan Y",
+   "Zhang C",
+   "Shi Z",
+   "Liao C",
+   "Qin J",
+   "Yang R"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43133515/",
+  "published": "2026-09-14",
+  "venue": "Radiation oncology (London, England)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43132833",
+  "topic_id": "MED-18",
+  "title": "Delays between CE mark and FDA regulatory approval of AI-enabled software for radiology",
+  "authors": [
+   "Ren Y",
+   "Windecker D",
+   "Shiri I",
+   "Gräni C",
+   "Fraser AG",
+   "Caiani EG",
+   "Siontis GC"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43132833/",
+  "published": "2026-08-22",
+  "venue": "NPJ digital medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140214",
+  "topic_id": "MED-19",
+  "title": "Moral Dilemmas in Spousal Caregiving for Young and Middle-Aged Patients With First Myocardial Infarction Using Mobile Health: A Qualitative Study",
+  "authors": [
+   "Zhou M",
+   "Zhang N",
+   "Yang L",
+   "Chen L",
+   "Liu X",
+   "Zhang H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140214/",
+  "published": "2026-12-04",
+  "venue": "Journal of advanced nursing",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140205",
+  "topic_id": "MED-19",
+  "title": "Rehabilitation Methods for Articulation Disorders After Surgery for Oral Cancer: A Scoping Review",
+  "authors": [
+   "Hashida N",
+   "Oura K",
+   "Hosokawa K",
+   "Takenaka Y",
+   "Inohara H"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140205/",
+  "published": "2026-12-04",
+  "venue": "Journal of oral rehabilitation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140130",
+  "topic_id": "MED-19",
+  "title": "Longitudinal adaptations to a 54-week periodized FES cycling protocol for Cybathlon 2024 in a person with complete spinal cord injury",
+  "authors": [
+   "Kim S",
+   "Lee SR",
+   "Kim Y",
+   "Cho W",
+   "Seo H",
+   "Lee K",
+   "Park K",
+   "Kim JY",
+   "Shin D"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140130/",
+  "published": "2026-12-04",
+  "venue": "Journal of neuroengineering and rehabilitation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139979",
+  "topic_id": "MED-19",
+  "title": "Disparities in Cardiac Rehabilitation Completion Among Hispanic Participants in a Hispanic-Majority City",
+  "authors": [
+   "Ossi J",
+   "Chait R",
+   "Regis S",
+   "Garcia T",
+   "Andrade-Bucknor S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139979/",
+  "published": "2026-12-04",
+  "venue": "Journal of racial and ethnic health disparities",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139718",
+  "topic_id": "MED-19",
+  "title": "Long-Term Outcomes of Pediatric Intestinal Transplant Recipients: Overseas Transplantation and Follow-up in Kuwait",
+  "authors": [
+   "Al-Ibrahim A",
+   "Al-Qabandi W",
+   "Buhamrah E",
+   "Thomas E"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139718/",
+  "published": "2026-12-04",
+  "venue": "Transplantation proceedings",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139649",
+  "topic_id": "MED-19",
+  "title": "Volitional control of neural dynamics supported by brain state-informed task initiation",
+  "authors": [
+   "Katayama Y",
+   "Iwama S",
+   "Ushiba J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139649/",
+  "published": "2026-12-04",
+  "venue": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139485",
+  "topic_id": "MED-19",
+  "title": "Two-stage rehabilitation strategy for post-COVID-19 condition: the RELOAD 2.0 randomised controlled trial",
+  "authors": [
+   "Jarosch I",
+   "Schneeberger T",
+   "Gloeckl R",
+   "Hahn R",
+   "Kroll D",
+   "Boensch M",
+   "Hitzl W",
+   "Koczulla AR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139485/",
+  "published": "2026-12-04",
+  "venue": "BMJ open respiratory research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139373",
+  "topic_id": "MED-19",
+  "title": "Pulmonary rehabilitation in idiopathic pulmonary fibrosis: importance of a disease-specific approach",
+  "authors": [
+   "Tiong SP",
+   "Wilson AM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139373/",
+  "published": "2026-12-04",
+  "venue": "Thorax",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139259",
+  "topic_id": "MED-19",
+  "title": "IMPLANT AND PROSTHETIC OUTCOMES OF FULL-ARCH IMPLANT-SUPPORTED MONOLITHIC ZIRCONIA FIXED DENTAL PROSTHESES FABRICATED USING A DIGITAL WORKFLOW: A 4-YEAR PROSPECTIVE COHORT STUDY",
+  "authors": [
+   "Kuleš D",
+   "Akulauskas M",
+   "Auškalnis L",
+   "Gendvilienė I",
+   "Rutkūnas V"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139259/",
+  "published": "2026-12-04",
+  "venue": "Journal of dentistry",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139086",
+  "topic_id": "MED-19",
+  "title": "Post-Acute Care Transitions Among Older Adults with Traumatic Brain Injury Receiving Fee-for-Service Medicare",
+  "authors": [
+   "Sharfman NM",
+   "Muhlmeister T",
+   "Kanani C",
+   "Roberts M",
+   "Seel RT",
+   "Kumar A",
+   "Chelimsky T",
+   "Karmarkar AM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139086/",
+  "published": "2026-12-04",
+  "venue": "Archives of physical medicine and rehabilitation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139067",
+  "topic_id": "MED-19",
+  "title": "[Implementing Practice Recommendations for the Promotion of Physical Activity in Medical Rehabilitation: Therapists' Needs for Support]",
+  "authors": [
+   "Matting L",
+   "Langhirt F",
+   "Pfeifer K",
+   "Jung A",
+   "Geidl W",
+   "Sudeck G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139067/",
+  "published": "2026-12-04",
+  "venue": "Die Rehabilitation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138689",
+  "topic_id": "MED-19",
+  "title": "Corrigendum to \"\"Living in the shadow of treatment\": Drug rehabilitation and life-course experiences of ethnic minority youth in Southwest China\" [International Journal of Drug Policy, Volume 158 (2026) 105584]",
+  "authors": [
+   "Song A",
+   "Dertadian GC"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138689/",
+  "published": "2026-12-04",
+  "venue": "The International journal on drug policy",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139540",
+  "topic_id": "MED-20",
+  "title": "Approach to complete unilateral opacification on a chest radiograph in children",
+  "authors": [
+   "Massie J",
+   "Bracken J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139540/",
+  "published": "2026-12-04",
+  "venue": "Archives of disease in childhood. Education and practice edition",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139522",
+  "topic_id": "MED-20",
+  "title": "Neurosurgical management and factors associated with outcome in penetrating craniocerebral and spinal injuries: a single-centre retrospective observational study",
+  "authors": [
+   "Korkmaz C",
+   "Yaşar S",
+   "İzci Y",
+   "Korkmaz EN",
+   "Kırık A",
+   "Kayhan S",
+   "Ezgü MC",
+   "Durmaz MO",
+   "Kutlay AM",
+   "Temiz NÇ",
+   "Tehli Ö"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139522/",
+  "published": "2026-12-04",
+  "venue": "BMJ military health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139509",
+  "topic_id": "MED-20",
+  "title": "Traumatic right adrenal injury after a fall from a mountain bike",
+  "authors": [
+   "Matsuyama A",
+   "Kawakami R",
+   "Inokuchi R",
+   "Doi K"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139509/",
+  "published": "2026-12-04",
+  "venue": "BMJ case reports",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139372",
+  "topic_id": "MED-20",
+  "title": "Increasing impacts of landscape fires upon respiratory health",
+  "authors": [
+   "Abramson MJ",
+   "Lane T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139372/",
+  "published": "2026-12-03",
+  "venue": "Thorax",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139371",
+  "topic_id": "MED-20",
+  "title": "Characterising impacts of a historically significant wildfire: multimethod analysis of the 2019 Kincade Fire and Sonoma County cardiopulmonary emergency department utilisation",
+  "authors": [
+   "Chang AY",
+   "Burke M",
+   "Kiang M",
+   "Haddad F",
+   "Heft-Neal S",
+   "Schulman EB",
+   "Tan AX",
+   "Nadeau KC",
+   "Odden MC"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139371/",
+  "published": "2026-12-03",
+  "venue": "Thorax",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140182",
+  "topic_id": "MED-20",
+  "title": "Fatalities in Swedish mountains",
+  "authors": [
+   "Jähnke G",
+   "Malmsborg R",
+   "Hylander J",
+   "Björnstig J",
+   "Westman A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140182/",
+  "published": "2026-11-18",
+  "venue": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140161",
+  "topic_id": "MED-20",
+  "title": "Triple innovations in acute critical illness management: integrating AI early warning, precision biomarkers, and telemedicine",
+  "authors": [
+   "Liu R",
+   "Wang J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140161/",
+  "published": "2026-09-14",
+  "venue": "Scandinavian journal of trauma, resuscitation and emergency medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139416",
+  "topic_id": "MED-21",
+  "title": "Autologous fat transfer versus DIEP flap breast reconstruction in patients with irradiated breast cancer (AFT-R): protocol for a multicentre randomised controlled trial in the Netherlands",
+  "authors": [
+   "Kuijlaars ZMA",
+   "Beugels J",
+   "van Kuijk SMJ",
+   "Piatkowski de Grzymala AA"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139416/",
+  "published": "2026-12-04",
+  "venue": "BMJ open",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139353",
+  "topic_id": "MED-21",
+  "title": "Post-Facelift Management Patterns: A Comprehensive National Survey of Facial Plastic Surgeons",
+  "authors": [
+   "Liu L",
+   "Vasudevan SS",
+   "Hawkins A",
+   "Johnson E",
+   "Bundrick P",
+   "Dewan K"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139353/",
+  "published": "2026-12-04",
+  "venue": "Facial plastic surgery : FPS",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139352",
+  "topic_id": "MED-21",
+  "title": "Strategies for reducing carbon footprint using a one-stop clinic",
+  "authors": [
+   "Shamil E",
+   "Minty I",
+   "Randhawa P",
+   "Andrews PJ"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139352/",
+  "published": "2026-12-04",
+  "venue": "Facial plastic surgery : FPS",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139987",
+  "topic_id": "MED-22",
+  "title": "Reliability of pelvic obliquity measurements in non-ambulatory neuromuscular scoliosis: a comparison of the Osebold and Maloney methods",
+  "authors": [
+   "Urayama D",
+   "Taniguchi Y",
+   "Suzuki T",
+   "Ito M",
+   "Uno K",
+   "Nakarai H",
+   "Nakamoto H",
+   "Kato S",
+   "Tanaka S",
+   "Oshima Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139987/",
+  "published": "2026-12-05",
+  "venue": "European spine journal : official publication of the European Spine Society, the European Spinal Deformity Society, and the European Section of the Cervical Spine Research Society",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140202",
+  "topic_id": "MED-22",
+  "title": "Vocal Cord Dysfunction After Open Thoracic Aortic Surgery-an Underrecognized Complication Associated With Postoperative Pneumonia: A Systematic Review and Meta-Analysis",
+  "authors": [
+   "Walsh KL",
+   "Kumar N",
+   "Bardia A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140202/",
+  "published": "2026-12-04",
+  "venue": "Seminars in cardiothoracic and vascular anesthesia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139512",
+  "topic_id": "MED-22",
+  "title": "Unilateral catamenial pneumothorax and thoracic endometriosis syndrome in a recreational scuba diver: implications for fitness-to-dive assessment",
+  "authors": [
+   "Suwannahitatorn P",
+   "Saengungsumalee I"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139512/",
+  "published": "2026-12-04",
+  "venue": "BMJ case reports",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139408",
+  "topic_id": "MED-22",
+  "title": "Facilitators and barriers for the implementation of an audit and feedback dashboard for enhanced recovery after thoracic surgery: a qualitative study in the Netherlands",
+  "authors": [
+   "Mens PC",
+   "von Meyenfeldt EM",
+   "van den Berg R",
+   "Marres GMH",
+   "Anema JR",
+   "Zipfel N"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139408/",
+  "published": "2026-12-04",
+  "venue": "BMJ open",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139375",
+  "topic_id": "MED-22",
+  "title": "Evolution of evidence and clinical care in pleural infection: from fibrinolysis to precision medicine",
+  "authors": [
+   "Allen J",
+   "Toland S",
+   "Gleeson L"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139375/",
+  "published": "2026-12-04",
+  "venue": "Thorax",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139115",
+  "topic_id": "MED-22",
+  "title": "Comparison of Outcomes of High-Risk Coronary Artery Bypass Grafting at Centers with Versus Without Advanced Heart Failure Surgery",
+  "authors": [
+   "Kwon JH",
+   "Witer LJ",
+   "Pope NH",
+   "Zeigler SM",
+   "Shorbaji K",
+   "Blanding WM",
+   "Bhandari K",
+   "Kilic A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139115/",
+  "published": "2026-12-04",
+  "venue": "The Annals of thoracic surgery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139114",
+  "topic_id": "MED-22",
+  "title": "The Canon of Thoracic Surgery: A guide to Foundational Evidence for Trainees",
+  "authors": [
+   "Russo MG",
+   "Alcudia A",
+   "Rosenthal B",
+   "Tompkins AK",
+   "Meyerson SL",
+   "Cooke DT",
+   "Yang SC",
+   "Erkmen CP"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139114/",
+  "published": "2026-12-04",
+  "venue": "The Annals of thoracic surgery",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135857",
+  "topic_id": "MED-22",
+  "title": "Bedside Transcranial Doppler Unmasks Dynamic Cerebral and Carotid Steal After Carotid-Subclavian Bypass and Thoracic Endovascular Aortic Repair: A Case Report",
+  "authors": [
+   "Patel Y",
+   "Ferry M",
+   "Fargen K",
+   "Lata A",
+   "Tegeler C",
+   "Sarwal A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135857/",
+  "published": "2026-12-02",
+  "venue": "Critical care explorations",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140254",
+  "topic_id": "MED-22",
+  "title": "Waiting time before transcatheter aortic valve implantation: associations with preprocedural and postprocedural outcomes",
+  "authors": [
+   "Cocco M",
+   "Cavazza C",
+   "Pedone C",
+   "Biasco L",
+   "Moretti C",
+   "Cerrato E",
+   "Tumscitz C",
+   "Ottani F",
+   "Nobile G",
+   "Arioti M",
+   "Penzo C",
+   "Rubboli A",
+   "Erriquez A",
+   "Campo G",
+   "Casella G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140254/",
+  "published": "2026-12-01",
+  "venue": "Journal of cardiovascular medicine (Hagerstown, Md.)",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139482",
+  "topic_id": "MED-22",
+  "title": "Development and Validation of Nomogram Models for Predicting Grade 2 or Higher Radiation Pneumonitis Following Thoracic IMRT in Lung Cancer Patients in the Immunotherapy Era",
+  "authors": [
+   "Liu B",
+   "Wu H",
+   "Liu M",
+   "Pang X",
+   "Liu M",
+   "Yang F"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139482/",
+  "published": "2026-12-01",
+  "venue": "Thoracic cancer",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140326",
+  "topic_id": "MED-23",
+  "title": "Phosphoinositide Turnover Through Phospholipase C-Gamma Regulates Draper-Dependent Engulfment in Glia",
+  "authors": [
+   "Storer F",
+   "Mackinnon E",
+   "Lucas-Clarke H",
+   "Maddison D",
+   "Amadio L",
+   "Susobhanan T",
+   "Malik BR",
+   "Peters OM",
+   "Smith GA"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140326/",
+  "published": "2027-02-01",
+  "venue": "Glia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140303",
+  "topic_id": "MED-23",
+  "title": "An Empowering Story: Mixed Methods Effectiveness and Process Evaluation Study of a Narrative Intervention to Promote Personal Recovery in Persons With Personality Disorders",
+  "authors": [
+   "Pol S",
+   "Senten A",
+   "Bulsink-Sanders S",
+   "Toivonen H",
+   "Drossaert C",
+   "Westerhof G"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140303/",
+  "published": "2027-02-01",
+  "venue": "Personality and mental health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139972",
+  "topic_id": "MED-23",
+  "title": "Cholesterol Matters: The Mechanism of Membrane Rigidity's Role in Amyloid Beta Aggregation Through the AMPK/ACC1 Pathway",
+  "authors": [
+   "Yu Q",
+   "Ma H",
+   "Li H",
+   "Yang Y",
+   "Sun X",
+   "Man X",
+   "Deng Q"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139972/",
+  "published": "2026-12-04",
+  "venue": "Molecular neurobiology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139831",
+  "topic_id": "MED-23",
+  "title": "Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD",
+  "authors": [
+   "Gao J",
+   "Qin S",
+   "Tang F",
+   "Ding M",
+   "Xu J",
+   "Wang EJ",
+   "Li H",
+   "Shukla D",
+   "Vicuna L",
+   "Guerrero E",
+   "Deng L",
+   "Miyagi M",
+   "Liang J",
+   "Li PP",
+   "Wang X"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139831/",
+  "published": "2026-12-04",
+  "venue": "Nature neuroscience",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139748",
+  "topic_id": "MED-23",
+  "title": "Cost-effectiveness of Confirmatory PSA Testing Before MRI and Biopsy in Men with PSA ≥3 ng/ml Based on the PROBASE Screening Trial",
+  "authors": [
+   "Grott CA",
+   "Krilaviciute A",
+   "Carlsson SV",
+   "Liermann J",
+   "Al-Monajjed R",
+   "Lakes J",
+   "Herkommer K",
+   "Gschwend JE",
+   "Goeldner V",
+   "Kuczyk M",
+   "Harke NN",
+   "Kristiansen G",
+   "Hadaschik B",
+   "Schimmöller L",
+   "Antoch G",
+   "Schlemmer HP",
+   "Benner A",
+   "Seibold P",
+   "Behrens S",
+   "Kaaks R",
+   "Becker N",
+   "Albers P",
+   "Debus J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139748/",
+  "published": "2026-12-04",
+  "venue": "European urology oncology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139282",
+  "topic_id": "MED-23",
+  "title": "Lipid signaling at the gut interface: The emerging role of Sphingosine-1-phosphate in health and disease",
+  "authors": [
+   "Shekhar C",
+   "Malek AMD",
+   "De A",
+   "Kumar N",
+   "Gowda D",
+   "Ambatipudi K",
+   "Rao R",
+   "Yeatman T",
+   "Gowda SGB"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139282/",
+  "published": "2026-12-04",
+  "venue": "Pharmacology & therapeutics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139149",
+  "topic_id": "MED-23",
+  "title": "Endometriosis Chronic Pain Phenotypes and Nicotinamide Adenine Dinucleotide (NAD+) Metabolism: A Scoping Review",
+  "authors": [
+   "Quevedo A",
+   "Judkins TC",
+   "Tamargo JA",
+   "Andrews H",
+   "Migaud M",
+   "Fillingim R",
+   "Leeuwenburgh C",
+   "Strath LJ"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139149/",
+  "published": "2026-12-04",
+  "venue": "The journal of pain",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138920",
+  "topic_id": "MED-23",
+  "title": "Inter-alpha inhibitor proteins ameliorate white matter injury after cerebral ischemia in ovine fetuses",
+  "authors": [
+   "Chen XF",
+   "Yalcin EB",
+   "Zhang J",
+   "Adjepong K",
+   "Lee B",
+   "Gallucci G",
+   "Tong M",
+   "Lim YP",
+   "Donahue JE",
+   "Stopa EG",
+   "de la Monte SM",
+   "Stonestreet BS"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138920/",
+  "published": "2026-12-04",
+  "venue": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138830",
+  "topic_id": "MED-23",
+  "title": "Complication, clinical outcome, and risk factor comparison after spinal surgery in patients older than 65 and 75 years",
+  "authors": [
+   "İdiz H",
+   "Seçer M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138830/",
+  "published": "2026-12-04",
+  "venue": "Journal of clinical neuroscience : official journal of the Neurosurgical Society of Australasia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140374",
+  "topic_id": "MED-24",
+  "title": "GDF-15 as a prognostic biomarker and predictor of immunotherapy response in patients with solid tumors",
+  "authors": [
+   "Berger JM",
+   "Englisch C",
+   "Kleinberger M",
+   "Sunder-Plassmann V",
+   "Fürst J",
+   "Korpan M",
+   "Solano I",
+   "Gottmann L",
+   "Starzer AM",
+   "Pabinger I",
+   "Ay C",
+   "Bergen ES",
+   "Preusser M",
+   "Berghoff AS"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140374/",
+  "published": "2026-12-31",
+  "venue": "Oncoimmunology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140265",
+  "topic_id": "MED-24",
+  "title": "Mechanisms and Translational Prospects of the Transfer RNA-Derived Small RNA-Regulated MAPK Signaling Axis in Human Diseases: A Narrative Review",
+  "authors": [
+   "Gu F",
+   "Tang Z",
+   "Wang W",
+   "Zhou J",
+   "Sun H",
+   "Wu L",
+   "Xuan S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140265/",
+  "published": "2026-12-05",
+  "venue": "Medical science monitor : international medical journal of experimental and clinical research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140236",
+  "topic_id": "MED-24",
+  "title": "Ultra-Sensitive Electrochemiluminescent Detection of miRNA-423 for Early Screening of Uranium-Induced Nephrotoxicity",
+  "authors": [
+   "Zhao W",
+   "Zhao J",
+   "Xue Y",
+   "Liu S",
+   "Liu X",
+   "Wang Z",
+   "Hua D"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140236/",
+  "published": "2026-12-05",
+  "venue": "Analytical chemistry",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139727",
+  "topic_id": "MED-24",
+  "title": "Tissue-resident memory signatures define a pro-inflammatory T-cell phenotype associated with disease activity and renal involvement in systemic lupus erythematosus",
+  "authors": [
+   "Wu CS",
+   "Chen MH",
+   "Liu FC",
+   "Shieh YJ",
+   "Shen YS",
+   "Liao HJ",
+   "Chyuan IT"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139727/",
+  "published": "2026-12-05",
+  "venue": "Journal of the Formosan Medical Association = Taiwan yi zhi",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140294",
+  "topic_id": "MED-24",
+  "title": "Population-Scale P-Selectin Adhesion as a Risk and Response Biomarker in Sickle Cell Disease",
+  "authors": [
+   "White J",
+   "Zaidi AU",
+   "Bellemare K",
+   "Blyden GT",
+   "Bronté L",
+   "Glaros AK",
+   "Campbell AD",
+   "Martin OY",
+   "Pennington S",
+   "Alvarez OA",
+   "Woldie IL",
+   "Minniti C",
+   "Okeke N",
+   "Hines PC"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140294/",
+  "published": "2026-12-04",
+  "venue": "American journal of hematology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140039",
+  "topic_id": "MED-24",
+  "title": "Leveraging PKPD Modeling and Simulation to Characterize sNfL Dynamics and Predict Paclitaxel-Induced Peripheral Neurotoxicity in Patients",
+  "authors": [
+   "Ibrahim EIK",
+   "Girdenytė M",
+   "Velasco R",
+   "Bruna J",
+   "Argyriou AA",
+   "Kalofonos HP",
+   "Loryan I",
+   "Friberg LE"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140039/",
+  "published": "2026-12-04",
+  "venue": "Clinical pharmacology and therapeutics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139966",
+  "topic_id": "MED-24",
+  "title": "External validation of pretreatment serum lactate dehydrogenase as a prognostic biomarker in glioblastoma: individual-patient data from two randomized trial cohorts",
+  "authors": [
+   "Tini P",
+   "Donnini F",
+   "Minniti G",
+   "Pastina P",
+   "Rubino G",
+   "Chibbaro S",
+   "Cerase A",
+   "Mazzei MA"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139966/",
+  "published": "2026-12-04",
+  "venue": "Journal of neuro-oncology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139905",
+  "topic_id": "MED-24",
+  "title": "Removing genetic effects on plasma proteins enhances their utility as predictive disease biomarkers",
+  "authors": [
+   "Fusco D",
+   "Yang Z",
+   "Viippola E",
+   "Cajuso T",
+   "Corbetta A",
+   "Caime C",
+   "German J",
+   "Fu M",
+   "Argentieri MA",
+   "FinnGen",
+   "Kachuri L",
+   "Provero P",
+   "Nakanishi T",
+   "Yang Z",
+   "Ganna A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139905/",
+  "published": "2026-12-04",
+  "venue": "Nature genetics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140325",
+  "topic_id": "MED-25",
+  "title": "Diagnostic delay and severity phenotypes in Chinese patients with hidradenitis suppurativa",
+  "authors": [
+   "Hu Y",
+   "Yue B",
+   "Zheng Y",
+   "Fan M",
+   "Lai Y",
+   "Chen J",
+   "Yuan Y",
+   "Yan F",
+   "Li J",
+   "Jiang M",
+   "Lin J",
+   "Gong Y",
+   "Wang S",
+   "Liu Q",
+   "Zouboulis CC",
+   "Wu W",
+   "Ma Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140325/",
+  "published": "2026-12-05",
+  "venue": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139942",
+  "topic_id": "MED-25",
+  "title": "SARIFA in colorectal cancer: a simple H&E marker of distinct biology at the invasive front",
+  "authors": [
+   "Alshibani S",
+   "Owen DR",
+   "Farnell D",
+   "Pai RK",
+   "Schaeffer DF"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139942/",
+  "published": "2026-12-05",
+  "venue": "Virchows Archiv : an international journal of pathology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139674",
+  "topic_id": "MED-25",
+  "title": "Validation of patient-reported postoperative complication status after major noncardiac surgery: a secondary analysis of a multicentre randomised controlled trial",
+  "authors": [
+   "Khalil N",
+   "Hutton J",
+   "Kidd G",
+   "Branje K",
+   "Chun R",
+   "Eskander A",
+   "Fergusson D",
+   "Gillis C",
+   "Khadaroo RG",
+   "Lee S",
+   "Moloo H",
+   "Muscedere J",
+   "Nelson G",
+   "Saha T",
+   "Serrano PE",
+   "Taljaard M",
+   "Jackson AIR",
+   "Gagne S",
+   "Wijeysundera DN",
+   "Hladkowicz E",
+   "McIsaac DI"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139674/",
+  "published": "2026-12-04",
+  "venue": "British journal of anaesthesia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139413",
+  "topic_id": "MED-25",
+  "title": "Physical activity, decision-making and mental health across development: a longitudinal secondary analysis of the UK Millennium Cohort Study",
+  "authors": [
+   "Kohlhepp D",
+   "Dawes H",
+   "Scerif G",
+   "Mansfield K"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139413/",
+  "published": "2026-12-04",
+  "venue": "BMJ open",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139351",
+  "topic_id": "MED-25",
+  "title": "2026 Asia Pacific Heart Rhythm Society (APHRS) Guidelines on Stroke Prevention in Atrial Fibrillation: Executive Summary",
+  "authors": [
+   "Chao TF",
+   "Lip GYH",
+   "Chan YH",
+   "Lee SR",
+   "Li MF",
+   "Kim D",
+   "Kuo L",
+   "Okumura K",
+   "Tse HF",
+   "Choi EK",
+   "Chen M",
+   "Joung B",
+   "Krittayaphong R",
+   "Middeldorp ME",
+   "Soejima K",
+   "Park HN"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139351/",
+  "published": "2026-12-04",
+  "venue": "Thrombosis and haemostasis",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139325",
+  "topic_id": "MED-25",
+  "title": "Impact of Race on Vulvar Melanoma-Specific Survival: a study of the Surveillance, Epidemiology, and End Results Program",
+  "authors": [
+   "Sheth S",
+   "Joshi TP",
+   "Orengo IF"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139325/",
+  "published": "2026-12-04",
+  "venue": "Journal of the American Academy of Dermatology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139185",
+  "topic_id": "MED-25",
+  "title": "A review of foot-and-mouth disease virus serotype SAT1: cross-continental transmission risk and emergency response strategies in China",
+  "authors": [
+   "Zhao S",
+   "Li Y",
+   "Hao Y",
+   "Chen S",
+   "Diao Y",
+   "Wu F"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139185/",
+  "published": "2026-12-04",
+  "venue": "Microbial pathogenesis",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139097",
+  "topic_id": "MED-25",
+  "title": "Seroprevalence and risk factors for toxoplasma, rubella, cytomegalovirus, and herpes simplex virus infections (TORCH complex) in third-trimester pregnant women in northeastern Iraq",
+  "authors": [
+   "Shawkat SJ",
+   "Mustafa SA",
+   "Ayubi E",
+   "Amini R",
+   "Ansari N",
+   "Faghih-Soleimani M",
+   "Jalilian FA"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139097/",
+  "published": "2026-12-04",
+  "venue": "Infectious diseases now",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139054",
+  "topic_id": "MED-25",
+  "title": "Subjective wellbeing and mortality in adults from 25 high-income, middle-income, and low-income countries: a prospective cohort study",
+  "authors": [
+   "van Reekum EA",
+   "Joundi RA",
+   "Miller V",
+   "Rangarajan S",
+   "Wissing MP",
+   "Lanas F",
+   "Lear S",
+   "Poirier P",
+   "Li W",
+   "Cai Q",
+   "Zhu Y",
+   "Oguz A",
+   "Avezum A",
+   "Mohan I",
+   "Lakshmi PVM",
+   "Rosengren A",
+   "Yusuf R",
+   "Diaz ML",
+   "Anand S",
+   "Mat-Nasir N",
+   "Lopez-Jaramillo P",
+   "Palileo-Villanueva LM",
+   "Mohammadifard N",
+   "Félix C",
+   "Iqbal R",
+   "Basiak-Rasala A",
+   "Alhabib KF",
+   "Davletov K",
+   "Khatib R",
+   "Khansaheb H",
+   "Barbarash O",
+   "Yeates K",
+   "Mirrakhimov E",
+   "Chifamba J",
+   "Yusuf S",
+   "PURE Study Investigators"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139054/",
+  "published": "2026-12-04",
+  "venue": "The lancet. Healthy longevity",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138948",
+  "topic_id": "MED-25",
+  "title": "Temporal trends in head and neck cancer among older adults in Brazil: A Hospital-Based analysis from 2001 to 2020",
+  "authors": [
+   "Passos Jorge GMC",
+   "Kowalski LP",
+   "Matos LL"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138948/",
+  "published": "2026-12-04",
+  "venue": "Brazilian journal of otorhinolaryngology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138783",
+  "topic_id": "MED-25",
+  "title": "The epidemiology burden and management of inflammatory bowel diseases: a decade of insights from the epi-IIRN nationwide cohort",
+  "authors": [
+   "Atia O",
+   "Focht G",
+   "Friss C",
+   "Mendelovici-Tzvi A",
+   "Sinai E",
+   "Ben-Tov A",
+   "Zacay G",
+   "Matz E",
+   "Zekaria S",
+   "Bar-Yoseph H",
+   "Schwartz D",
+   "Eliakim R",
+   "Kopylov U",
+   "Ben-Horin S",
+   "Yanai H",
+   "Chowers Y",
+   "Dotan I",
+   "Turner D"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138783/",
+  "published": "2026-12-04",
+  "venue": "Journal of Crohn's & colitis",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138741",
+  "topic_id": "MED-25",
+  "title": "Trends in Atrial Fibrillation Emergency Care in a Large Electronic Health Record Network, 2016-2025",
+  "authors": [
+   "Oltman CG",
+   "Taylor B",
+   "Lee J",
+   "Liu J",
+   "Gupta A",
+   "Moussa ID"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138741/",
+  "published": "2026-12-04",
+  "venue": "JACC. Advances",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139399",
+  "topic_id": "MED-26",
+  "title": "Low-cost multicomponent intervention to promote physical activity in workplaces in Japan: the active workplace cluster randomised controlled trial - a study protocol",
+  "authors": [
+   "Zou C",
+   "Kim J",
+   "Shi Y",
+   "Gosho M",
+   "Kobayashi H",
+   "Sasai H",
+   "Watanabe K",
+   "Shimazu A",
+   "Kamimura K",
+   "Kanamori S",
+   "Yoshimoto T",
+   "Tsukinoki R",
+   "Kai Y",
+   "Shigematsu R",
+   "Nakata Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139399/",
+  "published": "2026-12-04",
+  "venue": "BMJ open",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139362",
+  "topic_id": "MED-26",
+  "title": "Perception profiles of digital technologies for occupational health and safety (OHS): an exploratory study of OHS professionals in Portugal",
+  "authors": [
+   "Correia A",
+   "Faria H",
+   "Queirós J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139362/",
+  "published": "2026-12-04",
+  "venue": "International journal of occupational safety and ergonomics : JOSE",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139429",
+  "topic_id": "MED-26",
+  "title": "Occupational therapy practices in preventing and managing pressure injuries for National Disability Insurance Scheme participants: A cross-sectional survey",
+  "authors": [
+   "Merlin M",
+   "Coxon K",
+   "Kersten M",
+   "Brabrook C",
+   "Rose A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139429/",
+  "published": "2026-12-01",
+  "venue": "Australian occupational therapy journal",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138515",
+  "topic_id": "MED-26",
+  "title": "Occupational exposure to styrene in a fibreglass-reinforced plastics company: an integrated assessment of inhalation exposure, dermal contact, and biological monitoring",
+  "authors": [
+   "Claus R",
+   "Creta M",
+   "Vandewoude E",
+   "Duca RC",
+   "Poels K",
+   "Godderis L",
+   "Vanoirbeek J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138515/",
+  "published": "2026-11-20",
+  "venue": "Annals of work exposures and health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135281",
+  "topic_id": "MED-26",
+  "title": "Health management under PM2.5 pollution: perspectives of patients, families, communities, and health-care providers in Northern Thailand",
+  "authors": [
+   "Boonchieng W",
+   "Chariyalertsak S",
+   "Naksen W",
+   "Champrasert P",
+   "Thongduang K",
+   "Phuwitthanasap T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135281/",
+  "published": "2026-11-19",
+  "venue": "Frontiers in public health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43135167",
+  "topic_id": "MED-26",
+  "title": "A brief self-report scale for screening heat illness risk in heat-exposed young men: development and multicentre validation in China",
+  "authors": [
+   "Qiu Y",
+   "Huang Q",
+   "Lin Q",
+   "He L",
+   "Zeng Q",
+   "Zhong L",
+   "Song J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43135167/",
+  "published": "2026-11-19",
+  "venue": "Frontiers in public health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43134995",
+  "topic_id": "MED-26",
+  "title": "Neurobiological mechanisms underlying the health hazards of exposure to low-frequency sound and infrasound: a review of environmental and occupational public health",
+  "authors": [
+   "Xie S",
+   "Lv X",
+   "Zhu ZR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43134995/",
+  "published": "2026-11-19",
+  "venue": "Frontiers in public health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139189",
+  "topic_id": "MED-27",
+  "title": "A curcumin-derived bioactive carbon dot-based \"carrier-as-drug\" nanoplatform enhances the druggability and anti-colitis efficacy of celastrol",
+  "authors": [
+   "Du Y",
+   "Zhao Y",
+   "Li X",
+   "Ren T",
+   "Tang Y",
+   "Wang Y"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139189/",
+  "published": "2026-12-04",
+  "venue": "Nanomedicine : nanotechnology, biology, and medicine",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139910",
+  "topic_id": "MED-28",
+  "title": "From in vitro studies to clinical decision-making: a challenge for evidence-based dentistry",
+  "authors": [
+   "Nasser M",
+   "La Rosa GRM",
+   "Sheikholeslamian M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139910/",
+  "published": "2026-12-04",
+  "venue": "Evidence-based dentistry",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140151",
+  "topic_id": "MED-28",
+  "title": "Is dental students' toothbrushing effectiveness and self-perception related to their curriculum? - A cross-sectional observational study",
+  "authors": [
+   "Berneburg N",
+   "Bottenbruch C",
+   "Weik U",
+   "Eidenhardt Z",
+   "Götz-Hahn F",
+   "Kraft D",
+   "Stenger M",
+   "Samans B",
+   "Sohrabi K",
+   "Sick B",
+   "Deinzer R"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140151/",
+  "published": "2026-12-03",
+  "venue": "BMC oral health",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138894",
+  "topic_id": "MED-28",
+  "title": "Three-dimensional dental comparison for forensic identification: Distinguishing twins and measuring the effect of temporal change",
+  "authors": [
+   "Perkins H",
+   "Hughes T",
+   "Forrest A",
+   "Higgins D"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138894/",
+  "published": "2026-12-01",
+  "venue": "Forensic science international",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138654",
+  "topic_id": "MED-29",
+  "title": "Academic Credit for Nurse Residency Completion: Advancing RN to BS Education",
+  "authors": [
+   "Janotha BL",
+   "Lewin K",
+   "Doelger M",
+   "Laurita K",
+   "Gambino KM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138654/",
+  "published": "2026-12-08",
+  "venue": "The Journal of nursing education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138653",
+  "topic_id": "MED-29",
+  "title": "Recognizing Best Practices for Teaching Undergraduate Nursing Students in a Climate of Misinformation Surrounding Health Care",
+  "authors": [
+   "Smith CE",
+   "Lutter SL",
+   "Davis JE"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138653/",
+  "published": "2026-12-08",
+  "venue": "The Journal of nursing education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138652",
+  "topic_id": "MED-29",
+  "title": "Preparing Nursing Students to Care for Undocumented Immigrants: A Case-Based Educational Innovation",
+  "authors": [
+   "Salguero R",
+   "Cross L"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138652/",
+  "published": "2026-12-08",
+  "venue": "The Journal of nursing education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138651",
+  "topic_id": "MED-29",
+  "title": "How Empathy, Psychological Resilience, and Peer Relationships Influence Nursing Students' Prosocial Behavior: A Multicenter Longitudinal Study",
+  "authors": [
+   "Ma Z",
+   "Fu Y",
+   "Jing J",
+   "Liu D",
+   "Xie N",
+   "Chen C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138651/",
+  "published": "2026-12-08",
+  "venue": "The Journal of nursing education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138650",
+  "topic_id": "MED-29",
+  "title": "When Class Becomes Court: A Mock Trial Experience for Prelicensure Nursing Students",
+  "authors": [
+   "Hudgins-Graham BN",
+   "Qualls KA",
+   "Durbin TM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138650/",
+  "published": "2026-12-08",
+  "venue": "The Journal of nursing education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138649",
+  "topic_id": "MED-29",
+  "title": "Rethinking Assessment Validity in the Age of Generative AI: The Reasoning Visibility Model",
+  "authors": [
+   "Zakhari R"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138649/",
+  "published": "2026-12-08",
+  "venue": "The Journal of nursing education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138648",
+  "topic_id": "MED-29",
+  "title": "TRIAGED: A Gamified Approach to Teaching Risk Assessment in Mental Health Nursing",
+  "authors": [
+   "Montgomery A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138648/",
+  "published": "2026-12-08",
+  "venue": "The Journal of nursing education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138645",
+  "topic_id": "MED-29",
+  "title": "Preceptorship Reconsidered: Distinguishing Educational Structure From Learning Mechanism",
+  "authors": [
+   "MacWilliams B",
+   "Englund HM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138645/",
+  "published": "2026-12-08",
+  "venue": "The Journal of nursing education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138644",
+  "topic_id": "MED-29",
+  "title": "StepUp Tool Versus Standard Curriculum: Comparison of First-Year Nursing Students' Experiential Learning",
+  "authors": [
+   "Wong FMF",
+   "Yuen KT"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138644/",
+  "published": "2026-12-08",
+  "venue": "The Journal of nursing education",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138633",
+  "topic_id": "MED-29",
+  "title": "Competency assessment of nursing clinical simulation facilitators: a best practice implementation project",
+  "authors": [
+   "Gray B",
+   "Palokas M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138633/",
+  "published": "2026-12-07",
+  "venue": "JBI evidence implementation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138628",
+  "topic_id": "MED-29",
+  "title": "Teaching cultural competence to undergraduate nursing students: a best practice implementation project",
+  "authors": [
+   "Davis KG",
+   "Palokas M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138628/",
+  "published": "2026-12-07",
+  "venue": "JBI evidence implementation",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140298",
+  "topic_id": "MED-29",
+  "title": "Beyond the human dyad: An ethical reconceptualisation of person-centred fundamental care in an AI-mediated era",
+  "authors": [
+   "Shouli M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140298/",
+  "published": "2026-12-04",
+  "venue": "Nursing ethics",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140286",
+  "topic_id": "MED-29",
+  "title": "Editorial: Nursing Knowledge Development-Artful Application",
+  "authors": [
+   "Ortiz MR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140286/",
+  "published": "2026-12-04",
+  "venue": "Nursing science quarterly",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140240",
+  "topic_id": "MED-29",
+  "title": "Trauma and Change During Long-Term Resettlement Among North Korean Refugee Women: A Descriptive Phenomenological Study",
+  "authors": [
+   "Kim SH",
+   "Kim B"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140240/",
+  "published": "2026-12-04",
+  "venue": "Journal of the American Psychiatric Nurses Association",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140363",
+  "topic_id": "MED-30",
+  "title": "Targeting Nitric Oxide Synthase 2 Reverses Learning Deficits in an Oligodendrocyte-Focused Model of Costello Syndrome",
+  "authors": [
+   "Martinez C",
+   "Lopez S",
+   "Hernandez D",
+   "Figueroa A",
+   "López-Lorenzo KD",
+   "Rodriguez J",
+   "Radhakrishnan V",
+   "Rodríguez-Rodríguez M",
+   "Winkler AM",
+   "Cisneros-Mejorado A",
+   "Nishiyama A",
+   "López-Juárez A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140363/",
+  "published": "2027-02-01",
+  "venue": "Glia",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140248",
+  "topic_id": "MED-30",
+  "title": "The Crop Plant Economics Spectrum: A meta-analysis of trait plasticity and resource economic strategies across cultivated sunflower",
+  "authors": [
+   "Regush GM",
+   "Dowell JA",
+   "Temme AA",
+   "Mandel JR",
+   "Jamaldin A",
+   "Todesco M",
+   "Hulke BS",
+   "Prasifka JR",
+   "Bahmani K",
+   "Goolsby EW",
+   "Mason CM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140248/",
+  "published": "2026-12-05",
+  "venue": "Annals of botany",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139993",
+  "topic_id": "MED-30",
+  "title": "From local oxCCO signals to vascular function: what human photobiomodulation studies actually demonstrate",
+  "authors": [
+   "Sapalo A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139993/",
+  "published": "2026-12-05",
+  "venue": "Lasers in medical science",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140189",
+  "topic_id": "MED-30",
+  "title": "Interpreting multimodal MRI associations as evidence of brain fluid transport requires construct-specific validation",
+  "authors": [
+   "Zhang Y",
+   "Jiang J"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140189/",
+  "published": "2026-12-04",
+  "venue": "Fluids and barriers of the CNS",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139825",
+  "topic_id": "MED-30",
+  "title": "Expression of oncogenic R-RAS2/TC21 in the ovary promotes tumor formation, Sertoli-like differentiation and infertility",
+  "authors": [
+   "Fernández-Pisonero I",
+   "Imbach KJ",
+   "Grases D",
+   "Sánchez-Martín M",
+   "García-Macías C",
+   "Abad A",
+   "Paramio JM",
+   "Gaytan F",
+   "Toledo G",
+   "Díaz-Glez C",
+   "Moreno-Bueno G",
+   "Matias-Guiu X",
+   "Esteller M",
+   "Porta-Pardo E",
+   "Bustelo XR"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139825/",
+  "published": "2026-12-04",
+  "venue": "Oncogene",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139715",
+  "topic_id": "MED-30",
+  "title": "Ecology of fear in biological control",
+  "authors": [
+   "Ali J",
+   "Tonğa A",
+   "Chen R",
+   "Hermann SL",
+   "Li Q",
+   "Gurr GM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139715/",
+  "published": "2026-12-04",
+  "venue": "Trends in ecology & evolution",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139658",
+  "topic_id": "MED-30",
+  "title": "Food-Effort Expenditure for Rewards Task in Women across the Binge-Eating Spectrum: Behavioral Performance and Postauricular Reflex Responding",
+  "authors": [
+   "Franco VF",
+   "Benning SD",
+   "Racine SE"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139658/",
+  "published": "2026-12-04",
+  "venue": "The International journal of eating disorders",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139643",
+  "topic_id": "MED-30",
+  "title": "Effects of altered haemoglobin composition on oxygen physiology in preterm infants: an observational cohort study",
+  "authors": [
+   "Bailey DN",
+   "Stark M",
+   "Crawford TM",
+   "Andersen C"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139643/",
+  "published": "2026-12-04",
+  "venue": "Archives of disease in childhood. Fetal and neonatal edition",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139278",
+  "topic_id": "MED-30",
+  "title": "Altered cell-surface properties and squalene recovery without cell disruption in a squalene-overproducing strain of Saccharomyces cerevisiae",
+  "authors": [
+   "Joho A",
+   "Kagiwada S"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139278/",
+  "published": "2026-12-04",
+  "venue": "Journal of biotechnology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139273",
+  "topic_id": "MED-30",
+  "title": "Integrating speed breeding and artificial intelligence for improving food system resilience and protecting genetic diversity",
+  "authors": [
+   "Jiang C",
+   "Fan X",
+   "Yang Q",
+   "Wang T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139273/",
+  "published": "2026-12-04",
+  "venue": "Journal of genetics and genomics = Yi chuan xue bao",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139133",
+  "topic_id": "MED-30",
+  "title": "Heterogeneity of Gram-positive bacteremia: Implications for management and research in Staphylococcus aureus and vancomycin-resistant Enterococcus bacteremia",
+  "authors": [
+   "Cairns KA",
+   "Mudrik-Zohar H",
+   "Tong SYC",
+   "Fowler VG Jr",
+   "Holland TL",
+   "Mourad A"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139133/",
+  "published": "2026-12-04",
+  "venue": "Clinical microbiology and infection : the official publication of the European Society of Clinical Microbiology and Infectious Diseases",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139080",
+  "topic_id": "MED-30",
+  "title": "Prophage-membrane vesicle interactions in bacteria: Mechanisms, genetic transfer, biological consequences, and translational opportunities",
+  "authors": [
+   "Tabassum N",
+   "Kim YM",
+   "Khan F"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139080/",
+  "published": "2026-12-04",
+  "venue": "Biotechnology advances",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139009",
+  "topic_id": "MED-30",
+  "title": "AMPKα2β2γ3 activation is necessary for contraction-induced insulin sensitization of skeletal muscle",
+  "authors": [
+   "Henriksen NS",
+   "Eskesen NO",
+   "Kido K",
+   "Andersen NR",
+   "Birk JB",
+   "Kjøbsted R",
+   "Wojtaszewski JFP"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139009/",
+  "published": "2026-12-04",
+  "venue": "American journal of physiology. Endocrinology and metabolism",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139007",
+  "topic_id": "MED-30",
+  "title": "Computational Tools for Design and Validation of Peptide-Directed Antibodies",
+  "authors": [
+   "Nair A",
+   "Young QA",
+   "Song JJ",
+   "Mehta Y",
+   "Yang CR",
+   "Raghuram V",
+   "Khan S",
+   "Chen L",
+   "Murillo-de-Ozores AR",
+   "Mejia R",
+   "Chou CL",
+   "Pisitkun T",
+   "Knepper MA"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139007/",
+  "published": "2026-12-04",
+  "venue": "American journal of physiology. Renal physiology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138798",
+  "topic_id": "MED-30",
+  "title": "Current status of biotic feed additives and their effects on shrimp immunity and health",
+  "authors": [
+   "Huang YT",
+   "Foey A",
+   "Merrifield DL",
+   "Rawling M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138798/",
+  "published": "2026-12-04",
+  "venue": "Fish & shellfish immunology",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43139187",
+  "topic_id": "VET-01",
+  "title": "Electrocardiographic and metabolic effects of a commercial amitraz formulation in the amazonian fish Colossoma macropomum with complementary molecular modeling",
+  "authors": [
+   "Cruz JN",
+   "Lins A",
+   "Eiró-Quirino L",
+   "Farias RAF",
+   "Bittencourt DR",
+   "da Silva Coutinho AP",
+   "de Almeida Cardoso E",
+   "Duarte LC",
+   "Guimarães LRS",
+   "de Freitas SHR",
+   "Hamoy M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43139187/",
+  "published": "2026-12-04",
+  "venue": "Comparative biochemistry and physiology. Toxicology & pharmacology : CBP",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138779",
+  "topic_id": "VET-01",
+  "title": "Referral-guided veterinary specialty care is associated with positive owner experiences, perceived health benefits, and greater trust in veterinary medicine",
+  "authors": [
+   "Saunders RS",
+   "Flory A",
+   "Clark B",
+   "Sramek A",
+   "Merkhassine M",
+   "Tokiwa M",
+   "Sprinkle M",
+   "Hall T",
+   "Lenox C",
+   "Williamson B",
+   "Ness K",
+   "Minsel T"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138779/",
+  "published": "2026-12-04",
+  "venue": "Journal of the American Veterinary Medical Association",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43138778",
+  "topic_id": "VET-01",
+  "title": "Survey reveals emotional distress and career-exit intentions following negative online reviews among veterinarians",
+  "authors": [
+   "Kogan LR",
+   "Rishniw M"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43138778/",
+  "published": "2026-12-04",
+  "venue": "Journal of the American Veterinary Medical Association",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140173",
+  "topic_id": "VET-02",
+  "title": "Quantitative serological phenotypes reveal regulatory genetic variation underlying host immune responses to brucellosis in naturally infected sheep",
+  "authors": [
+   "Li J",
+   "Luo M",
+   "Zhu Y",
+   "Hu Z",
+   "Pu Y",
+   "Zhao Q",
+   "Jiang L",
+   "Ma Y",
+   "Ding J",
+   "He X"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140173/",
+  "published": "2026-09-15",
+  "venue": "BMC veterinary research",
+  "section": "main"
+ },
+ {
+  "source": "pubmed",
+  "id": "43140341",
+  "topic_id": "VET-03",
+  "title": "Moral Concern Toward Humans and Other Animals Across Age: Insights From Multiple Measures and Open-Ended Reasoning",
+  "authors": [
+   "Thiede N",
+   "Liebal K",
+   "Maurits L",
+   "Neldner K",
+   "Kalinke S",
+   "Haun DBM"
+  ],
+  "link": "https://pubmed.ncbi.nlm.nih.gov/43140341/",
+  "published": "2027-01-01",
+  "venue": "Developmental science",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://spectrum.ieee.org/robot-sounds",
+  "topic_id": "ROB-03",
+  "title": "The Ups and Downs of Robot Sounds",
+  "authors": [],
+  "link": "https://spectrum.ieee.org/robot-sounds",
+  "published": "2026-12-05",
+  "venue": "IEEE Spectrum",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+  "topic_id": "QNT-01",
+  "title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+  "authors": [],
+  "link": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+  "published": "2026-12-05",
+  "venue": "The Quantum Insider",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+  "topic_id": "QNT-01",
+  "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+  "authors": [],
+  "link": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+  "published": "2026-12-05",
+  "venue": "The Quantum Insider",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+  "topic_id": "QNT-05",
+  "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+  "authors": [],
+  "link": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+  "published": "2026-12-05",
+  "venue": "The Quantum Insider",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+  "topic_id": "QNT-01",
+  "title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+  "authors": [],
+  "link": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+  "published": "2026-12-05",
+  "venue": "The Quantum Insider",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://thequantuminsider.com/2026/12/05/guest-post-six-layers-six-gaps-where-quantum-computing-stands-today/",
+  "topic_id": "QNT-01",
+  "title": "Guest Post — Six Layers, Six Gaps: Where Quantum Computing Stands Today",
+  "authors": [],
+  "link": "https://thequantuminsider.com/2026/12/05/guest-post-six-layers-six-gaps-where-quantum-computing-stands-today/",
+  "published": "2026-12-05",
+  "venue": "The Quantum Insider",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+  "topic_id": "QNT-01",
+  "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
+  "authors": [],
+  "link": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+  "published": "2026-12-05",
+  "venue": "The Quantum Insider",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+  "topic_id": "QNT-01",
+  "title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+  "authors": [],
+  "link": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+  "published": "2026-12-05",
+  "venue": "The Quantum Insider",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261206000017",
+  "topic_id": "ECO-02",
+  "title": "월 130만원 버는데 순자산 1억5000만원…적게 번다고 꼭 가난한건 아니었다",
+  "authors": [],
+  "link": "https://www.etnews.com/20261206000017",
+  "published": "2026-12-06",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261206000014",
+  "topic_id": "BIO-03",
+  "title": "백신 불신하더니…“공기로 전파” 사라졌던 전염병에 사망자 속출하는 美",
+  "authors": [],
+  "link": "https://www.etnews.com/20261206000014",
+  "published": "2026-12-06",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261206000003",
+  "topic_id": "ECO-01",
+  "title": "한국 부자 54만5000명 첫 50만명 돌파…보유 금융자산 3436조원",
+  "authors": [],
+  "link": "https://www.etnews.com/20261206000003",
+  "published": "2026-12-06",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261205000119",
+  "topic_id": "SEM-07",
+  "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
+  "authors": [],
+  "link": "https://www.etnews.com/20261205000119",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261205000110",
+  "topic_id": "ECO-01",
+  "title": "고점 대비 '30% 뚝' 엔비디아 1조 넘게 사들인 서학개미…청문회 후 변동성은 예측 불가",
+  "authors": [],
+  "link": "https://www.etnews.com/20261205000110",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261205000109",
+  "topic_id": "GEO-02",
+  "title": "젠슨 황도 청문회선 '모르쇠'…“기억 안 난다” 138번, “모른다” 122번",
+  "authors": [],
+  "link": "https://www.etnews.com/20261205000109",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261205000108",
+  "topic_id": "GEO-01",
+  "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속'",
+  "authors": [],
+  "link": "https://www.etnews.com/20261205000108",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261205000100",
+  "topic_id": "MOB-04",
+  "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등 편익 개선 기대",
+  "authors": [],
+  "link": "https://www.etnews.com/20261205000100",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261205000090",
+  "topic_id": "MED-14",
+  "title": "[단독] 11번가, 개인정보 유출 사고…개인정보위·KISA 신고 완료",
+  "authors": [],
+  "link": "https://www.etnews.com/20261205000090",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261204000299",
+  "topic_id": "FLG-01",
+  "title": "코끼리는 다 순하다는 편견…印서 야생 코끼리 공격에 프랑스 여성 참변",
+  "authors": [],
+  "link": "https://www.etnews.com/20261204000299",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261205000088",
+  "topic_id": "VET-01",
+  "title": "안성시·SK하이닉스, 반도체 방류수 '물길 변경' 추진…농업용수 취수도 개편",
+  "authors": [],
+  "link": "https://www.etnews.com/20261205000088",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261204000234",
+  "topic_id": "ECO-04",
+  "title": "[ET시선] AI 해킹 시대, 거래소 경쟁력은 이용자 보호",
+  "authors": [],
+  "link": "https://www.etnews.com/20261204000234",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261205000074",
+  "topic_id": "ECO-03",
+  "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+  "authors": [],
+  "link": "https://www.etnews.com/20261205000074",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261205000055",
+  "topic_id": "CSX-04",
+  "title": "“스타벅스 다신 안간다더니, 더 갔다”…11월 결제액, 논란 전 수준 넘어 올해 최대",
+  "authors": [],
+  "link": "https://www.etnews.com/20261205000055",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261205000036",
+  "topic_id": "ECO-03",
+  "title": "마이크로드라마 매출 90%는 中 앱…한국·인도 플랫폼은 상장 채비",
+  "authors": [],
+  "link": "https://www.etnews.com/20261205000036",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.etnews.com/20261204000341",
+  "topic_id": "BIO-03",
+  "title": "게이츠재단, 서울사무소 개소…한국 백신·진단기기 국제조달 돕는다",
+  "authors": [],
+  "link": "https://www.etnews.com/20261204000341",
+  "published": "2026-12-05",
+  "venue": "전자신문 오늘의뉴스",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+  "topic_id": "CSX-01",
+  "title": "Best Buy slashes $890 off the RTX 5070-powered HP HyperX Omen 15 gaming laptop — 16-core Ryzen 9 8940HX, 180 Hz 2.5K display, and upgradeable memory",
+  "authors": [],
+  "link": "https://www.tomshardware.com/laptops/gaming-laptops/best-buy-slashes-usd890-off-the-rtx-5070-powered-hp-hyperx-omen-15-gaming-laptop-16-core-ryzen-9-8940hx-180-hz-2-5k-display-and-upgradeable-memory",
+  "published": "2026-12-05",
+  "venue": "Tom's Hardware",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+  "topic_id": "CSX-02",
+  "title": "Dev revamps 45-year-old DOS and Windows 3.1 with drivers that support modern audio, disks, and USB",
+  "authors": [],
+  "link": "https://www.tomshardware.com/video-games/retro-gaming/dev-revamps-45-year-old-dos-and-windows-3-1-with-drivers-that-support-modern-audio-disks-and-usb-on-new-systems-adds-nvme-usb4-thunderbolt-intel-hd-audio-and-blu-ray-udf-support",
+  "published": "2026-12-05",
+  "venue": "Tom's Hardware",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+  "topic_id": "SEM-10",
+  "title": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
+  "authors": [],
+  "link": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+  "published": "2026-12-05",
+  "venue": "Tom's Hardware",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
+  "topic_id": "CSX-01",
+  "title": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
+  "authors": [],
+  "link": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
+  "published": "2026-12-05",
+  "venue": "Tom's Hardware",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
+  "topic_id": "BAT-04",
+  "title": "More battery-powered locomotives headed to Union Pacific yards in 2027",
+  "authors": [],
+  "link": "https://electrek.co/2026/12/05/more-battery-powered-locomotives-headed-to-union-pacific-yards-in-2027/",
+  "published": "2026-12-05",
+  "venue": "Electrek",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+  "topic_id": "MOB-04",
+  "title": "Port of Oakland gets a new charging depot – and 300 Tesla Semis to go with it",
+  "authors": [],
+  "link": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+  "published": "2026-12-05",
+  "venue": "Electrek",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+  "topic_id": "MED-11",
+  "title": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
+  "authors": [],
+  "link": "https://www.sciencedaily.com/releases/2026/12/261202040559.htm",
+  "published": "2026-12-05",
+  "venue": "ScienceDaily Health & Medicine",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+  "topic_id": "MED-06",
+  "title": "Scientists discover a hidden backup power system inside the heart",
+  "authors": [],
+  "link": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm",
+  "published": "2026-12-05",
+  "venue": "ScienceDaily Health & Medicine",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.sciencedaily.com/releases/2026/11/261129014732.htm",
+  "topic_id": "MED-07",
+  "title": "Scientists uncover new clues to repairing nerve damage in multiple sclerosis",
+  "authors": [],
+  "link": "https://www.sciencedaily.com/releases/2026/11/261129014732.htm",
+  "published": "2026-12-05",
+  "venue": "ScienceDaily Health & Medicine",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
+  "topic_id": "MED-05",
+  "title": "FDA grants breakthrough device designation to technology that tests cancer drugs on a child's own cancer cells",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-fda-grants-breakthrough-device-technology.html",
+  "published": "2026-12-06",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html",
+  "topic_id": "MED-05",
+  "title": "Starting HPV vaccination at age 9 could help more children complete cancer-preventing vaccine series",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-hpv-vaccination-age-children-cancer.html",
+  "published": "2026-12-05",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-exposure-fine-particulate-wildfires-breast.html",
+  "topic_id": "MED-09",
+  "title": "Exposure to fine particulate matter from wildfires may be associated with breast cancer risk",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-exposure-fine-particulate-wildfires-breast.html",
+  "published": "2026-12-05",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-tracking-bodies-motion-limb-injuries.html",
+  "topic_id": "MED-02",
+  "title": "Tracking bodies in motion to treat lower limb injuries",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-tracking-bodies-motion-limb-injuries.html",
+  "published": "2026-12-05",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-lab-hiv-approach.html",
+  "topic_id": "MED-10",
+  "title": "Lab model puts both steps of HIV 'shock and kill' approach to the test",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-lab-hiv-approach.html",
+  "published": "2026-12-05",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-genetics-pain-large-scale-uncovers.html",
+  "topic_id": "MED-17",
+  "title": "The genetics of pain: Large-scale study uncovers new links across the genome",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-genetics-pain-large-scale-uncovers.html",
+  "published": "2026-12-05",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-access-opioid-treatment-hundreds.html",
+  "topic_id": "MED-17",
+  "title": "Expanding access to opioid treatment associated with hundreds of saved lives",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-access-opioid-treatment-hundreds.html",
+  "published": "2026-12-05",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-wholebody-mri-scans-social-media.html",
+  "topic_id": "MED-18",
+  "title": "Whole‑body MRI scans are all over social media. Tempted? Maybe read this first",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-wholebody-mri-scans-social-media.html",
+  "published": "2026-12-05",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-flu-surging-fueled-holiday.html",
+  "topic_id": "MED-10",
+  "title": "Flu is surging across the US, fueled by shopping and holiday gatherings",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-flu-surging-fueled-holiday.html",
+  "published": "2026-12-05",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html",
+  "topic_id": "MED-10",
+  "title": "These 4 superbugs are urgent threats to public health: Q&A with infectious disease expert",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-superbugs-urgent-threats-health-qa.html",
+  "published": "2026-12-05",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://medicalxpress.com/news/2026-12-tools-breast-cancer-doctors-tailor.html",
+  "topic_id": "MED-09",
+  "title": "New tools could improve breast cancer detection and help doctors tailor treatment",
+  "authors": [],
+  "link": "https://medicalxpress.com/news/2026-12-tools-breast-cancer-doctors-tailor.html",
+  "published": "2026-12-05",
+  "venue": "Medical Xpress",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045236",
+  "topic_id": "MED-07",
+  "title": "[신간] 무의식이 나를 만든다",
+  "authors": [],
+  "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045236",
+  "published": "2026-12-06",
+  "venue": "청년의사",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045240",
+  "topic_id": "MED-05",
+  "title": "전공의 지원율 1위는 성형외과…'살리겠다' 필수과는 '0명' 속출",
+  "authors": [],
+  "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045240",
+  "published": "2026-12-06",
+  "venue": "청년의사",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261206021300030",
+  "topic_id": "MED-24",
+  "title": "쿠팡, 산청군 찾아 무료 건강검진 제공…8개월 새 3천800명 검진",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261206021300030",
+  "published": "2026-12-06",
+  "venue": "연합뉴스 건강",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261206021400009",
+  "topic_id": "MED-04",
+  "title": "네 번째 임기 앞둔 룰라 브라질 대통령 피부암 수술",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261206021400009",
+  "published": "2026-12-06",
+  "venue": "연합뉴스 건강",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261206020100052",
+  "topic_id": "MED-02",
+  "title": "사천 공공산후조리원 건립 본격 착수…내년 12월 준공",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261206020100052",
+  "published": "2026-12-06",
+  "venue": "연합뉴스 건강",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261204050200056",
+  "topic_id": "MED-10",
+  "title": "제주도, 겨울철 노로바이러스 예방…식품 위생점검",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261204050200056",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 건강",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261204147500530",
+  "topic_id": "MED-20",
+  "title": "중증응급환자 관내 응급실 이용률 제주 94% vs 세종 39%",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261204147500530",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 건강",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261204100000017",
+  "topic_id": "MED-08",
+  "title": "필수의약품 재고공유망 내년 첫 구축…공급부족 실시간 대응",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261204100000017",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 건강",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261206013800003",
+  "topic_id": "ECO-03",
+  "title": "무협 \"내년 수출 1조4천억달러…반도체·컴퓨터 30%대 증가\"",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261206013800003",
+  "published": "2026-12-06",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205042600002",
+  "topic_id": "ECO-02",
+  "title": "은행 정기예금 금리 줄줄이 인상…연 4%대 상품 속속 등장",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205042600002",
+  "published": "2026-12-06",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261204137900054",
+  "topic_id": "ECO-01",
+  "title": "전남광주 개발이익 시민환원 제도화…지역 재투자 유도",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261204137900054",
+  "published": "2026-12-06",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261204111700061",
+  "topic_id": "ECO-02",
+  "title": "용인 '팜앤포레스트 타운' 내년 6월 건축 착공…2029년 개장",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261204111700061",
+  "published": "2026-12-06",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261204172500030",
+  "topic_id": "ECO-02",
+  "title": "초저가 매장도 '선택과 집중'…단독 앱은 닫고 오프라인은 늘려",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261204172500030",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205049000002",
+  "topic_id": "ECO-04",
+  "title": "금융당국, 입출금 적은 코인업체에 '100% 콜드월렛' 권고",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205049000002",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205043100002",
+  "topic_id": "ECO-01",
+  "title": "증시 조정에 저축은행 실적 급랭…상위 10곳 3분기 순익 73%↓",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205043100002",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205032800008",
+  "topic_id": "ECO-01",
+  "title": "이번주부터 '나스닥 23시간 거래' 개시…서학개미 영향은",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205032800008",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205047900002",
+  "topic_id": "ECO-01",
+  "title": "증시 안정·개혁 투트랙 본격화…증안펀드 출자사 규제완화 고심",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205047900002",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205040600002",
+  "topic_id": "ECO-02",
+  "title": "한은은 4.1%·노무라는 2.9%…엇갈리는 내년 한국 경제 전망",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205040600002",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205028400008",
+  "topic_id": "ECO-01",
+  "title": "[마켓인사이트] 잘나다가 오픈AI발 악재에 '덜컹'…코스피 향배는",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205028400008",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261204174400002",
+  "topic_id": "ECO-02",
+  "title": "칩플레이션 직격탄…컴퓨터 물가 25.1%↑·태블릿PC 등 24.3%↑",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261204174400002",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 경제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261206006600071",
+  "topic_id": "GEO-01",
+  "title": "트럼프 '입'으로 백악관 돌아오는 왈츠…정책조언 역할도 할듯",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261206006600071",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261206001700071",
+  "topic_id": "GEO-03",
+  "title": "트럼프 연계 기업들, 美의회 조사에 '행정특권' 방패막이 검토",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261206001700071",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261206000351085",
+  "topic_id": "GEO-04",
+  "title": "MI6 국장 \"AI 악용될 위험 실재…광범위한 사이버 혼란 온다\"(종합)",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261206000351085",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261206000300085",
+  "topic_id": "GEO-04",
+  "title": "MI6 국장 \"AI 악용될 위험 실재…광범위한 사이버 혼란 온다\"",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261206000300085",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261206000400071",
+  "topic_id": "GEO-02",
+  "title": "엔비디아 사태에 美의회 '대중 강경론' 부상…미중 휴전 시험대",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261206000400071",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205042300009",
+  "topic_id": "GEO-03",
+  "title": "공항서 지워진 존 웨인 이름, 트럼프가 국유림에 붙여",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205042300009",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205034351009",
+  "topic_id": "GEO-01",
+  "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명(종합)",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205034351009",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205035300009",
+  "topic_id": "GEO-03",
+  "title": "트럼프 \"김정은과 아주 좋은 관계…조만간 만날 것\"",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205035300009",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205034300009",
+  "topic_id": "GEO-01",
+  "title": "트럼프, 백악관 대변인에 왈츠 주유엔 대사 지명",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205034300009",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205031200009",
+  "topic_id": "GEO-03",
+  "title": "트럼프, '재즈 전설' 빌리 홀리데이 80년만에 사후 사면",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205031200009",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ },
+ {
+  "source": "rss",
+  "id": "https://www.yna.co.kr/view/AKR20261205030000071",
+  "topic_id": "GEO-03",
+  "title": "트럼프 \"각국 관세에 美 타격…美에 공장 안지으면 300% 관세\"",
+  "authors": [],
+  "link": "https://www.yna.co.kr/view/AKR20261205030000071",
+  "published": "2026-12-05",
+  "venue": "연합뉴스 국제",
+  "section": "main"
+ }
+]
